@@ -2,32 +2,1267 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مكتب باتك للاستشارات المعمارية · BATIC Architects | تصميم معماري ورخص بناء بالرياض</title>
-<meta name="description" content="مكتب باتك للاستشارات المعمارية والهندسية بالرياض: تصميم معماري وإنشائي، تصميم داخلي، إشراف هندسي، وإصدار رخص البناء وفق كود البناء السعودي SBC. تقييم 4.5 على قوقل.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>مكتب باتك للاستشارات المعمارية BATIC | تصميم معماري وداخلي في الرياض</title>
+<meta name="description" content="مكتب باتك للاستشارات المعمارية BATIC في شارع ابن الطفيل، الرياض. تصميم معماري وداخلي، تصاميم إنشائية، رخص بناء وإشراف هندسي وفق كود البناء السعودي. تقييم 4.5 من 11 مراجعة على قوقل.">
+<meta property="og:title" content="مكتب باتك للاستشارات المعمارية BATIC">
+<meta property="og:description" content="تصميمات معمارية وإنشائية متميزة، بشهادة عملائنا على خرائط Google. شارع ابن الطفيل، الرياض.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232326'/%3E%3Crect x='6' y='6' width='20' height='20' fill='none' stroke='%23f25a05' stroke-width='2.5'/%3E%3Cpath d='M6 20h20M14 6v26' stroke='%23f25a05' stroke-width='1.5'/%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   BATIC : Drafting Table concept
+   concrete grey + safety orange / Rubik + IBM Plex Mono
+   ============================================================ */
+@property --ang { syntax:'<angle>'; inherits:false; initial-value:0deg; }
+
+:root{
+  --paper:#e8e6e1;
+  --paper-2:#dcd9d3;
+  --sheet:#f7f5f0;
+  --sheet-2:#efece6;
+  --ink:#232326;
+  --ink-2:#57575d;
+  --ink-3:#8a8a90;
+  --hair:rgba(35,35,38,.16);
+  --hair-2:rgba(35,35,38,.3);
+  --orange:#f25a05;
+  --orange-2:#c94a02;
+  --orange-soft:rgba(242,90,5,.12);
+  --tape:rgba(226,207,152,.72);
+  --shadow-obj:0 1px 2px rgba(30,28,24,.10), 0 10px 28px rgba(30,28,24,.13), 0 24px 60px rgba(30,28,24,.10);
+  --shadow-flat:0 1px 2px rgba(30,28,24,.08), 0 6px 18px rgba(30,28,24,.09);
+  --ease-out:cubic-bezier(.22,.9,.24,1);
+  --ease-spring:cubic-bezier(.32,.72,0,1);
+  --font-ar:'Rubik','Segoe UI',Tahoma,sans-serif;
+  --font-mono:'IBM Plex Mono','Courier New',monospace;
+  --ruler-h:18px;
+  --nav-h:64px;
+}
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; overflow-x:clip; }
+html:focus-within{ scroll-behavior:smooth; }
+body{
+  font-family:var(--font-ar);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:16.5px;
+  overflow-x:clip;
+  background:
+    radial-gradient(1300px 620px at 78% -8%, rgba(255,255,255,.55), transparent 62%),
+    radial-gradient(900px 700px at 6% 108%, rgba(35,35,38,.07), transparent 58%),
+    repeating-linear-gradient(0deg, rgba(35,35,38,.045) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(90deg, rgba(35,35,38,.045) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(0deg, rgba(35,35,38,.075) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(90deg, rgba(35,35,38,.075) 0 1px, transparent 1px 40px),
+    var(--paper);
+}
+[dir="rtl"]{ letter-spacing:0; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul{ list-style:none; }
+h1,h2,h3{ line-height:1.42; text-wrap:balance; font-weight:800; }
+p{ text-wrap:pretty; }
+.mono{ font-family:var(--font-mono); font-feature-settings:"locl" 0; }
+.num{ font-family:var(--font-mono); font-feature-settings:"locl" 0; direction:ltr; unicode-bidi:isolate; }
+.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
+.container{ width:min(1180px, 92%); margin-inline:auto; }
+section{ position:relative; padding-block:clamp(4.5rem, 9vw, 8.5rem); }
+
+::selection{ background:var(--orange); color:#fff; }
+
+/* ---------- Preloader : sheet being drafted ---------- */
+#preloader{
+  position:fixed; inset:0; z-index:2000;
+  display:grid; place-items:center;
+  background:
+    repeating-linear-gradient(0deg, rgba(35,35,38,.05) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(90deg, rgba(35,35,38,.05) 0 1px, transparent 1px 8px),
+    var(--paper);
+  transition:opacity .55s var(--ease-out), visibility .55s;
+}
+#preloader.hide{ opacity:0; visibility:hidden; }
+.pre-sheet{
+  background:var(--sheet); border:1.5px solid var(--hair-2);
+  padding:2rem 2.6rem; text-align:center; box-shadow:var(--shadow-obj);
+  transform:rotate(-1deg);
+}
+.pre-sheet svg{ width:84px; height:84px; margin-inline:auto; display:block; }
+.pre-draw{
+  stroke:var(--ink); stroke-width:2.4; fill:none; stroke-linecap:round;
+  stroke-dasharray:340; stroke-dashoffset:340;
+  animation:predraw 1.5s var(--ease-out) forwards;
+}
+.pre-draw.o{ stroke:var(--orange); animation-delay:.5s; }
+@keyframes predraw{ to{ stroke-dashoffset:0; } }
+.pre-name{ margin-top:.9rem; font-weight:800; font-size:1.1rem; }
+.pre-en{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.34em; color:var(--orange); margin-top:.1rem; }
+
+/* ---------- T-square ruler + progress ---------- */
+.ruler{
+  position:fixed; top:0; inset-inline:0; height:var(--ruler-h); z-index:1200;
+  background:linear-gradient(#f3f1ec, #e6e3dd);
+  border-bottom:1.5px solid var(--hair-2);
+}
+.ruler::before{
+  content:""; position:absolute; inset:0;
+  background:
+    repeating-linear-gradient(90deg, rgba(35,35,38,.5) 0 1px, transparent 1px 50px) bottom / 100% 12px no-repeat,
+    repeating-linear-gradient(90deg, rgba(35,35,38,.34) 0 1px, transparent 1px 10px) bottom / 100% 7px no-repeat;
+}
+#prog{
+  position:absolute; inset-block-end:-1.5px; inset-inline:0; height:4px;
+  background:var(--orange);
+  transform:scaleX(0); transform-origin:100% 50%;
+}
+@supports (animation-timeline: scroll()){
+  #prog{ animation:progGrow linear both; animation-timeline:scroll(root); }
+  @keyframes progGrow{ from{ transform:scaleX(0);} to{ transform:scaleX(1);} }
+}
+.thead{
+  position:fixed; top:0; inset-inline-start:clamp(10px,3vw,34px); z-index:1201;
+  width:26px; height:40px; background:linear-gradient(#3a3a40,#232326);
+  border-radius:0 0 4px 4px; box-shadow:0 3px 8px rgba(0,0,0,.25);
+}
+.thead::before,.thead::after{
+  content:""; position:absolute; inset-inline-start:9px; width:8px; height:8px; border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #b9b9c0, #6a6a72 70%);
+}
+.thead::before{ top:6px; } .thead::after{ bottom:6px; }
+@media (max-width:767px){ .thead{ display:none; } }
+
+/* ---------- Nav ---------- */
+#nav{
+  position:fixed; top:var(--ruler-h); inset-inline:0; z-index:1100;
+  height:var(--nav-h);
+  background:rgba(246,244,239,.72);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--hair);
+  transition:box-shadow .4s var(--ease-out), background .4s;
+}
+#nav.scrolled{ background:rgba(246,244,239,.92); box-shadow:0 10px 30px rgba(30,28,24,.10); }
+.nav-in{ height:100%; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.brand{ display:flex; align-items:center; gap:.7rem; }
+.brand-mark{ width:38px; height:38px; flex:none; }
+.brand-txt{ line-height:1.2; }
+.brand-ar{ font-weight:800; font-size:1.06rem; display:block; }
+.brand-en{ font-family:var(--font-mono); font-size:.62rem; letter-spacing:.3em; color:var(--orange); display:block; direction:ltr; text-align:end; }
+.nav-links{ display:flex; gap:clamp(.9rem,2vw,1.7rem); font-size:.95rem; font-weight:600; }
+.nav-links a{ position:relative; padding-block:.3rem; color:var(--ink-2); transition:color .3s; }
+.nav-links a::after{
+  content:""; position:absolute; inset-inline:0; bottom:0; height:2px; background:var(--orange);
+  transform:scaleX(0); transform-origin:100% 50%; transition:transform .35s var(--ease-out);
+}
+.nav-links a:hover{ color:var(--ink); }
+.nav-links a:hover::after{ transform:scaleX(1); }
+.nav-phone{
+  font-family:var(--font-mono); font-size:.86rem; font-weight:600; color:var(--ink);
+  border:1.5px solid var(--hair-2); padding:.42rem .85rem;
+  transition:border-color .3s, color .3s, background .3s;
+}
+.nav-phone:hover{ border-color:var(--orange); color:var(--orange); }
+@media (max-width:1020px){ .nav-links, .nav-phone{ display:none; } }
+
+/* burger */
+#burger{
+  display:none; width:46px; height:46px; border:1.5px solid var(--hair-2); background:var(--sheet);
+  cursor:pointer; position:relative; z-index:1300; flex:none;
+}
+#burger span{
+  position:absolute; inset-inline:11px; height:2px; background:var(--ink);
+  transition:transform .45s var(--ease-spring), top .45s var(--ease-spring), opacity .3s;
+}
+#burger span:nth-child(1){ top:15px; }
+#burger span:nth-child(2){ top:22px; }
+#burger span:nth-child(3){ top:29px; }
+#burger.open span:nth-child(1){ top:22px; transform:rotate(45deg); }
+#burger.open span:nth-child(2){ opacity:0; }
+#burger.open span:nth-child(3){ top:22px; transform:rotate(-45deg); }
+@media (max-width:1020px){ #burger{ display:block; } }
+
+/* menu overlay */
+#menu{
+  position:fixed; inset:0; z-index:1250;
+  background:
+    repeating-linear-gradient(0deg, rgba(35,35,38,.05) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(90deg, rgba(35,35,38,.05) 0 1px, transparent 1px 8px),
+    var(--sheet);
+  display:grid; place-items:center; text-align:center;
+  opacity:0; visibility:hidden; transition:opacity .45s var(--ease-out), visibility .45s;
+}
+#menu.open{ opacity:1; visibility:visible; }
+#menu ul{ display:grid; gap:1.1rem; }
+#menu a.mlink{
+  font-size:clamp(1.5rem, 6vw, 2.2rem); font-weight:800; color:var(--ink);
+  display:inline-block; transition:color .3s;
+}
+#menu a.mlink:hover{ color:var(--orange); }
+#menu li{ opacity:0; transform:translateY(26px); transition:opacity .5s var(--ease-out), transform .5s var(--ease-out); }
+#menu.open li{ opacity:1; transform:none; }
+#menu.open li:nth-child(1){ transition-delay:.06s; } #menu.open li:nth-child(2){ transition-delay:.11s; }
+#menu.open li:nth-child(3){ transition-delay:.16s; } #menu.open li:nth-child(4){ transition-delay:.21s; }
+#menu.open li:nth-child(5){ transition-delay:.26s; } #menu.open li:nth-child(6){ transition-delay:.31s; }
+#menu.open li:nth-child(7){ transition-delay:.36s; }
+.menu-meta{ margin-top:2rem; font-family:var(--font-mono); font-size:.8rem; color:var(--ink-2); }
+.menu-wa{
+  display:inline-flex; align-items:center; gap:.55rem; margin-top:1.1rem;
+  background:var(--orange); color:#fff; font-weight:700; padding:.8rem 1.5rem;
+}
+
+/* ---------- shared drafting pieces ---------- */
+.tape{
+  position:absolute; width:98px; height:27px; background:var(--tape);
+  mix-blend-mode:multiply; opacity:.9; pointer-events:none;
+  box-shadow:0 1px 3px rgba(0,0,0,.14);
+  clip-path:polygon(3% 0,97% 4%,100% 22%,98% 100%,2% 96%,0 74%);
+}
+.pin{
+  position:absolute; width:15px; height:15px; border-radius:50%; pointer-events:none;
+  background:radial-gradient(circle at 34% 28%, #ffab72, var(--orange) 58%, #953701);
+  box-shadow:0 5px 8px rgba(0,0,0,.3), inset 0 -2px 3px rgba(0,0,0,.25);
+}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:.55rem;
+  font-family:var(--font-mono); font-size:.74rem; font-weight:600; color:var(--ink-2);
+  border:1px solid var(--hair-2); background:var(--sheet);
+  padding:.35rem .85rem; margin-bottom:1.2rem;
+}
+.eyebrow i{ width:8px; height:8px; background:var(--orange); flex:none; display:inline-block; }
+.sec-head{ margin-bottom:clamp(2.2rem, 5vw, 3.6rem); max-width:760px; }
+.sec-head h2{ font-size:clamp(1.9rem, 4.6vw, 3.3rem); font-weight:900; line-height:1.42; }
+.sec-head p{ color:var(--ink-2); margin-top:.8rem; font-size:1.02rem; }
+.sec-num{
+  font-family:var(--font-mono); font-size:.72rem; letter-spacing:.28em; color:var(--orange);
+  display:block; margin-bottom:.4rem; direction:ltr; text-align:start; unicode-bidi:isolate;
+}
+[dir="rtl"] .sec-num{ text-align:end; }
+
+/* title block (لوحة بيانات) */
+.tblock{
+  border:1.5px solid var(--ink); background:var(--sheet);
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+  font-size:.8rem;
+}
+.tblock > div{ padding:.55rem .8rem; border-inline-start:1px solid var(--hair-2); }
+.tblock > div:first-child{ border-inline-start:none; }
+.tblock b{ display:block; font-family:var(--font-mono); font-size:.62rem; color:var(--ink-3); font-weight:600; margin-bottom:.1rem; }
+.tblock span{ font-weight:600; }
+@media (max-width:767px){
+  .tblock{ grid-template-columns:1fr 1fr; }
+  .tblock > div{ border-block-start:1px solid var(--hair); }
+  .tblock > div:nth-child(odd){ border-inline-start:none; }
+}
+
+/* reveal layer */
+.reveal{ opacity:0; transform:translateY(38px); transition:opacity .85s var(--ease-out), transform .85s var(--ease-out); }
+.reveal.visible{ opacity:1; transform:none; }
+.reveal.d1{ transition-delay:.08s; } .reveal.d2{ transition-delay:.16s; }
+.reveal.d3{ transition-delay:.24s; } .reveal.d4{ transition-delay:.32s; }
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  .reveal{ opacity:1 !important; transform:none !important; }
+  html{ scroll-behavior:auto; }
+}
+
+/* ---------- HERO : sheet A-001 pinned on the table ---------- */
+#hero{
+  padding-top:calc(var(--ruler-h) + var(--nav-h) + clamp(2.2rem, 5vh, 4.2rem));
+  padding-bottom:clamp(3rem, 6vw, 5rem);
+  contain:paint;
+}
+.hero-grid{
+  display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
+  gap:clamp(1.5rem, 3.5vw, 3rem); align-items:start;
+}
+.hero-sheet{
+  position:relative; background:var(--sheet);
+  border:1.5px solid rgba(35,35,38,.75);
+  box-shadow:var(--shadow-obj);
+  padding:clamp(1.5rem, 4vw, 3rem) clamp(1.4rem, 3.6vw, 2.8rem) clamp(1.2rem, 2.6vw, 2rem);
+  transform:rotate(-.7deg);
+  opacity:0; translate:0 26px;
+  transition:opacity .9s var(--ease-out) .15s, translate .9s var(--ease-out) .15s;
+}
+body.loaded .hero-sheet{ opacity:1; translate:0 0; }
+.hero-sheet .tape.t1{ top:-13px; inset-inline-start:8%; transform:rotate(-5deg); }
+.hero-sheet .tape.t2{ top:-13px; inset-inline-end:9%; transform:rotate(4deg); }
+.sheet-topline{
+  display:flex; justify-content:space-between; gap:.8rem; flex-wrap:wrap;
+  font-family:var(--font-mono); font-size:.68rem; letter-spacing:.14em; color:var(--ink-3);
+  border-bottom:1px solid var(--hair); padding-bottom:.7rem; margin-bottom:1.5rem;
+  direction:ltr;
+}
+.sheet-topline b{ color:var(--orange); font-weight:600; }
+.hero-eyebrow{ margin-bottom:1rem; }
+#hero h1{
+  font-size:clamp(2.35rem, 6.4vw, 5.3rem);
+  font-weight:900; line-height:1.32; letter-spacing:0;
+}
+.circwrap{ position:relative; display:inline-block; color:var(--orange-2); }
+.circwrap svg{
+  position:absolute; inset:-16% -9% -22%; width:118%; height:144%; pointer-events:none; overflow:visible;
+}
+.circwrap path{
+  fill:none; stroke:var(--orange); stroke-width:4.5; stroke-linecap:round; opacity:.85;
+  stroke-dasharray:100; stroke-dashoffset:100;
+  transition:stroke-dashoffset 1.3s var(--ease-out) 1s;
+}
+body.loaded .circwrap path{ stroke-dashoffset:0; }
+.hero-note{
+  display:flex; align-items:center; gap:.6rem; margin-top:1.1rem;
+  font-family:var(--font-mono); font-size:.8rem; font-weight:600; color:var(--ink-2);
+}
+.hero-note svg{ flex:none; width:40px; height:26px; overflow:visible; }
+.hero-note svg path{ fill:none; stroke:var(--orange); stroke-width:2.2; stroke-linecap:round; }
+.hero-lead{
+  margin-top:1.2rem; max-width:56ch; color:var(--ink-2); font-size:clamp(1rem, 1.6vw, 1.14rem);
+}
+.hero-ctas{ display:flex; flex-wrap:wrap; gap:.9rem; margin-top:1.8rem; }
+.btn{
+  display:inline-flex; align-items:center; gap:.6rem; font-weight:700; font-size:1rem;
+  padding:.95rem 1.7rem; border:1.5px solid transparent; cursor:pointer;
+  transition:transform .45s var(--ease-spring), box-shadow .45s var(--ease-spring), background .3s, color .3s, border-color .3s;
+}
+.btn:active{ transform:scale(.97); }
+.btn svg{ width:20px; height:20px; flex:none; }
+.btn-wa{ background:var(--orange); color:#fff; box-shadow:0 10px 26px rgba(242,90,5,.35); }
+.btn-wa:hover{ transform:translateY(-3px); box-shadow:0 16px 34px rgba(242,90,5,.42); background:var(--orange-2); }
+.btn-ghost{ background:transparent; color:var(--ink); border-color:var(--hair-2); }
+.btn-ghost:hover{ border-color:var(--ink); transform:translateY(-3px); }
+.sheet-foot{
+  margin-top:2rem; border-top:1.5px solid var(--ink);
+  display:flex; flex-wrap:wrap; gap:.3rem 1.6rem; padding-top:.6rem;
+  font-family:var(--font-mono); font-size:.68rem; color:var(--ink-3);
+}
+.sheet-foot span b{ color:var(--ink); font-weight:600; }
+
+/* hero side : tools on the table */
+.hero-side{ position:relative; min-height:420px; }
+.tool{ position:absolute; filter:drop-shadow(0 10px 16px rgba(30,28,24,.22)); }
+.tool-tri{ inset-inline-end:2%; top:0; width:min(240px, 60%); transform:rotate(11deg);
+  opacity:0; transition:opacity 1s var(--ease-out) .5s, transform 1s var(--ease-out) .5s; }
+body.loaded .tool-tri{ opacity:1; transform:rotate(8deg); }
+.tool-pencil{ inset-inline-start:-4%; bottom:26%; width:min(300px, 88%); transform:rotate(-7deg);
+  opacity:0; transition:opacity 1s var(--ease-out) .7s, transform 1s var(--ease-out) .7s; }
+body.loaded .tool-pencil{ opacity:1; transform:rotate(-4deg); }
+.coffee{
+  position:absolute; inset-inline-end:14%; bottom:2%;
+  width:110px; height:110px; border-radius:50%;
+  border:9px solid rgba(122,82,40,.12);
+  box-shadow:inset 0 0 0 2px rgba(122,82,40,.05);
+  pointer-events:none;
+}
+.loc-note{
+  position:absolute; inset-inline-end:4%; bottom:24%;
+  background:var(--sheet); border:1px solid var(--hair-2); box-shadow:var(--shadow-flat);
+  padding:1rem 1.2rem .9rem; max-width:230px; transform:rotate(2.4deg);
+  font-size:.86rem; line-height:1.7;
+  opacity:0; transition:opacity 1s var(--ease-out) .9s;
+}
+body.loaded .loc-note{ opacity:1; }
+.loc-note .pin{ top:-7px; inset-inline-start:calc(50% - 7px); }
+.loc-note b{ font-family:var(--font-mono); font-size:.72rem; color:var(--orange); display:block; direction:ltr; text-align:end; }
+@media (max-width:900px){
+  .hero-grid{ grid-template-columns:1fr; }
+  .hero-side{ min-height:0; height:150px; }
+  .tool-tri{ width:150px; top:-8px; }
+  .tool-pencil{ width:230px; bottom:6px; }
+  .loc-note,.coffee{ display:none; }
+  .hero-sheet{ transform:none; }
+}
+
+/* trust strip : ruler tape */
+.truststrip{
+  border-block:1.5px solid var(--ink);
+  background:
+    repeating-linear-gradient(90deg, rgba(35,35,38,.16) 0 1px, transparent 1px 46px) bottom / 100% 8px no-repeat,
+    var(--sheet);
+  padding:1rem 0 1.4rem;
+}
+.truststrip .container{ display:flex; flex-wrap:wrap; gap:.6rem 2.4rem; justify-content:center; }
+.truststrip span{ display:inline-flex; align-items:center; gap:.55rem; font-size:.92rem; font-weight:600; color:var(--ink-2); }
+.truststrip span i{ width:9px; height:9px; background:var(--orange); flex:none;
+  clip-path:polygon(50% 0,100% 100%,0 100%); display:inline-block; }
+
+/* ---------- ABOUT : wireframe -> solid ---------- */
+#about .about-grid{
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr);
+  gap:clamp(2rem, 5vw, 4.5rem); align-items:start;
+}
+.about-copy p{ color:var(--ink-2); margin-bottom:1rem; max-width:58ch; }
+.about-copy p strong{ color:var(--ink); }
+.spec-list{ margin-top:1.6rem; display:grid; gap:.85rem; }
+.spec-list li{
+  display:flex; gap:.85rem; align-items:flex-start; font-weight:600;
+  background:var(--sheet); border:1px solid var(--hair); padding:.85rem 1rem;
+  box-shadow:var(--shadow-flat);
+}
+.spec-list li .mono{ color:var(--orange); font-size:.72rem; font-weight:600; margin-top:.35rem; flex:none; }
+.bwrap{ position:sticky; top:calc(var(--ruler-h) + var(--nav-h) + 24px); }
+.bframe{
+  background:var(--sheet); border:1.5px solid rgba(35,35,38,.75); box-shadow:var(--shadow-obj);
+  padding:1.4rem 1.4rem .9rem; transform:rotate(.6deg);
+}
+.bframe svg{ width:100%; height:auto; display:block; }
+.bfill{ transform:scale(1,0); transform-origin:50% 100%; }
+.bwrap.visible .bfill{ transition:transform 2s var(--ease-out) .2s; transform:scale(1,1); }
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion: no-preference){
+    .bfill{ animation:bfillup linear both; animation-timeline:view(); animation-range:entry 30% cover 75%; transition:none; }
+    @keyframes bfillup{ from{ transform:scale(1,0);} to{ transform:scale(1,1);} }
+  }
+}
+.bcap{
+  display:flex; justify-content:space-between; gap:1rem; align-items:baseline;
+  border-top:1.5px solid var(--ink); margin-top:1rem; padding-top:.55rem;
+  font-family:var(--font-mono); font-size:.66rem; color:var(--ink-3);
+}
+.bcap b{ color:var(--orange); font-weight:600; }
+@media (max-width:900px){
+  #about .about-grid{ grid-template-columns:1fr; }
+  .bwrap{ position:static; }
+  .bframe{ transform:none; }
+}
+
+/* ---------- SERVICES : sheet index ---------- */
+#services{ contain:paint; }
+.svc-grid{
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+  gap:clamp(1.2rem, 2.6vw, 2rem);
+}
+.svc{
+  position:relative; background:var(--sheet); border:1.5px solid var(--hair-2);
+  box-shadow:var(--shadow-flat); padding:1.5rem 1.5rem 0;
+  display:flex; flex-direction:column;
+  transition:transform .6s var(--ease-spring), box-shadow .6s var(--ease-spring), border-color .4s;
+}
+.svc:nth-child(odd){ transform:rotate(-.55deg); }
+.svc:nth-child(even){ transform:rotate(.5deg); }
+.svc::before{
+  content:""; position:absolute; inset-inline:0; top:0; height:3px; background:var(--orange);
+  transform:scaleX(0); transform-origin:100% 50%; transition:transform .5s var(--ease-out);
+}
+.svc:hover{ transform:rotate(0) translateY(-8px); box-shadow:var(--shadow-obj); border-color:rgba(35,35,38,.6); }
+.svc:hover::before{ transform:scaleX(1); }
+.svc-top{
+  display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;
+  font-family:var(--font-mono); font-size:.74rem; color:var(--ink-3); direction:ltr;
+}
+.svc-no{ font-weight:600; color:var(--orange); font-size:.95rem; }
+.rev-tri{
+  display:inline-grid; place-items:center; width:26px; height:22px; font-size:.6rem; font-weight:600; color:var(--ink-2);
+  clip-path:polygon(50% 0,100% 100%,0 100%); background:var(--paper-2); padding-top:6px;
+}
+.svc h3{ font-size:1.28rem; font-weight:800; margin-bottom:.5rem; }
+.svc p{ color:var(--ink-2); font-size:.96rem; flex:1; }
+.svc-foot{
+  margin-top:1.2rem; border-top:1.5px solid var(--ink); margin-inline:-1.5rem; padding:.5rem 1.5rem;
+  display:flex; justify-content:space-between; gap:.6rem;
+  font-family:var(--font-mono); font-size:.62rem; color:var(--ink-3);
+}
+@media (max-width:767px){ .svc, .svc:nth-child(odd), .svc:nth-child(even){ transform:none; } }
+
+/* ---------- FIELDS gallery : duotone taped photos ---------- */
+#fields{ contain:paint; background:linear-gradient(rgba(35,35,38,.035), transparent 30%); }
+.field-grid{
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+  gap:clamp(1.4rem, 3vw, 2.4rem);
+}
+.fcard{ position:relative; background:var(--sheet); border:1px solid var(--hair-2);
+  padding:.9rem .9rem 1rem; box-shadow:var(--shadow-obj);
+  transition:transform .6s var(--ease-spring);
+}
+.fcard:nth-child(1){ transform:rotate(-1.1deg); }
+.fcard:nth-child(2){ transform:rotate(.9deg) translateY(14px); }
+.fcard:nth-child(3){ transform:rotate(-.7deg); }
+.fcard:nth-child(4){ transform:rotate(1.2deg) translateY(14px); }
+.fcard:hover{ transform:rotate(0) translateY(-6px); }
+.fcard .tape{ top:-12px; inset-inline-start:calc(50% - 49px); transform:rotate(-2deg); }
+.fimg{ position:relative; overflow:hidden; aspect-ratio:4/3.1; }
+.fimg img{
+  width:100%; height:100%; object-fit:cover;
+  filter:grayscale(1) contrast(1.06) brightness(1.02);
+  transform:scale(1.02);
+  transition:filter .8s var(--ease-out), transform 6s var(--ease-out);
+}
+.fimg::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(160deg, rgba(242,90,5,.34), rgba(35,35,38,.22) 62%);
+  mix-blend-mode:multiply; transition:opacity .8s;
+}
+.fcard:hover .fimg img{ filter:grayscale(.15) contrast(1.02); transform:scale(1.09); }
+.fcard:hover .fimg::after{ opacity:.35; }
+.flabel{
+  display:flex; justify-content:space-between; align-items:baseline; gap:.6rem; padding-top:.8rem;
+}
+.flabel h3{ font-size:1.02rem; font-weight:700; }
+.flabel span{ font-family:var(--font-mono); font-size:.62rem; color:var(--ink-3); direction:ltr; }
+.field-note{ margin-top:2.4rem; text-align:center; font-size:.85rem; color:var(--ink-3); }
+@media (max-width:767px){
+  .fcard, .fcard:nth-child(2), .fcard:nth-child(4){ transform:none; }
+}
+
+/* ---------- METHOD : revisions timeline ---------- */
+.rev-line{ position:relative; max-width:820px; margin-inline:auto; padding-inline-start:56px; display:grid; gap:1.6rem; }
+.rev-line::before{
+  content:""; position:absolute; inset-block:8px; inset-inline-start:17px; width:2px;
+  background:repeating-linear-gradient(var(--ink-3) 0 7px, transparent 7px 13px);
+}
+.rstep{ position:relative; background:var(--sheet); border:1px solid var(--hair-2); box-shadow:var(--shadow-flat); padding:1.2rem 1.4rem; }
+.rstep::before{
+  content:""; position:absolute; inset-inline-start:-56px; top:14px;
+  width:36px; height:30px; background:var(--sheet); border:1.5px solid var(--ink);
+  clip-path:polygon(50% 0,100% 100%,0 100%);
+}
+.rstep::after{
+  content:attr(data-rev); position:absolute; inset-inline-start:-56px; top:22px; width:36px;
+  text-align:center; font-family:var(--font-mono); font-size:.62rem; font-weight:600; color:var(--orange);
+  direction:ltr;
+}
+.rstep h3{ font-size:1.12rem; display:flex; align-items:baseline; gap:.7rem; flex-wrap:wrap; }
+.rstep h3 .mono{ font-size:.68rem; color:var(--orange); letter-spacing:.16em; }
+.rstep p{ color:var(--ink-2); font-size:.95rem; margin-top:.3rem; }
+
+/* ---------- REVIEWS : pinned notes on the table ---------- */
+#reviews{ contain:paint; }
+.notes{
+  display:grid; grid-template-columns:1.15fr .85fr; gap:clamp(1.4rem, 3vw, 2.4rem);
+  align-items:start;
+}
+.note{
+  position:relative; background:var(--sheet); border:1px solid var(--hair-2);
+  box-shadow:var(--shadow-obj); padding:2rem 1.8rem 1.4rem;
+}
+.note-a{ transform:rotate(-1.1deg); }
+.note-a .pin{ top:-7px; inset-inline-start:calc(50% - 7px); }
+.note-a blockquote{
+  font-size:clamp(1.5rem, 3.2vw, 2.35rem); font-weight:800; line-height:1.55;
+}
+.note-a blockquote::before{ content:"\201C"; color:var(--orange); font-size:1.4em; line-height:0; vertical-align:-.35em; margin-inline-end:.15rem; }
+.note cite{
+  display:flex; align-items:center; gap:.6rem; font-style:normal; margin-top:1.2rem;
+  font-size:.88rem; color:var(--ink-2); font-weight:600;
+}
+.gdot{ width:22px; height:22px; border-radius:50%; flex:none; display:grid; place-items:center;
+  background:var(--ink); color:#fff; font-family:var(--font-mono); font-size:.7rem; }
+.note-b{ transform:rotate(1deg); margin-top:2.2rem; }
+.note-b .tape{ top:-12px; inset-inline-end:14%; transform:rotate(5deg); }
+.note-b h3{ font-size:.95rem; color:var(--ink-3); font-weight:600; margin-bottom:.8rem; }
+.note-b blockquote{ display:grid; gap:.9rem; }
+.note-b blockquote span{ display:flex; gap:.6rem; align-items:baseline; font-weight:600; font-size:.98rem; flex-wrap:wrap; }
+.note-b blockquote .num{ color:var(--ink-3); font-size:.78rem; }
+.note-c{ transform:rotate(-.6deg); margin-top:1.6rem; text-align:center; padding-bottom:1.8rem; }
+.note-c .pin{ top:-7px; inset-inline-end:18%; }
+.rate-big{
+  font-family:var(--font-mono); font-size:clamp(3.4rem, 7vw, 5rem); font-weight:600; line-height:1;
+  color:var(--ink); direction:ltr;
+}
+.rate-big small{ font-size:.32em; color:var(--ink-3); }
+.stars{ display:inline-block; position:relative; margin-top:.5rem; height:26px; width:142px; }
+.stars svg{ position:absolute; inset:0; width:142px; height:26px; }
+.stars .fill{ clip-path:inset(0 0 0 14px); }
+.note-c blockquote{ margin-top:.6rem; font-size:.95rem; font-weight:600; color:var(--ink-2); }
+.note-c cite{ justify-content:center; }
+.rev-actions{ margin-top:2.6rem; display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+.rev-honest{ font-size:.83rem; color:var(--ink-3); }
+@media (max-width:900px){
+  .notes{ grid-template-columns:1fr; }
+  .note-a,.note-b,.note-c{ transform:none; margin-top:0; }
+}
+
+/* ---------- FAQ ---------- */
+#faq .container{ max-width:860px; }
+:root{ interpolate-size:allow-keywords; }
+.faq-item{
+  background:var(--sheet); border:1px solid var(--hair-2); box-shadow:var(--shadow-flat);
+  margin-bottom:.9rem;
+}
+.faq-item summary{
+  cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:1rem;
+  padding:1.1rem 1.4rem; font-weight:700; font-size:1.05rem;
+}
+.faq-item summary::-webkit-details-marker{ display:none; }
+.faq-x{ flex:none; width:22px; height:22px; position:relative; transition:transform .45s var(--ease-spring); }
+.faq-x::before,.faq-x::after{ content:""; position:absolute; background:var(--orange); inset-inline:0; top:10px; height:2px; }
+.faq-x::after{ transform:rotate(90deg); transition:transform .45s var(--ease-spring); }
+.faq-item[open] .faq-x{ transform:rotate(45deg); }
+.faq-item .faq-body{ padding:0 1.4rem 1.2rem; color:var(--ink-2); font-size:.97rem; }
+::details-content{ height:0; overflow:clip; transition:height .35s var(--ease-out), content-visibility .35s allow-discrete; }
+details[open]::details-content{ height:auto; }
+
+/* ---------- CONSULT form ---------- */
+#consult .form-sheet{
+  max-width:720px; margin-inline:auto; background:var(--sheet);
+  border:1.5px solid rgba(35,35,38,.75); box-shadow:var(--shadow-obj);
+  padding:0; position:relative; transform:rotate(-.4deg);
+}
+#consult .form-head{
+  border-bottom:1.5px solid var(--ink); padding:1rem 1.6rem;
+  display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap;
+}
+#consult .form-head h2{ font-size:1.5rem; font-weight:900; }
+#consult .form-head span{ font-family:var(--font-mono); font-size:.68rem; color:var(--orange); direction:ltr; }
+#consult form{ padding:1.8rem 1.6rem 2rem; display:grid; gap:1.2rem; }
+.f-row{ display:grid; gap:.4rem; }
+.f-row label{ font-family:var(--font-mono); font-size:.7rem; font-weight:600; color:var(--ink-3); }
+.f-row input,.f-row select{
+  width:100%; border:1.5px solid var(--hair-2); background:#fff; padding:.85rem 1rem;
+  font-family:var(--font-ar); font-size:1rem; color:var(--ink);
+  transition:border-color .3s, box-shadow .3s;
+  border-radius:0; appearance:none;
+}
+.f-row select{ background-image:linear-gradient(45deg, transparent 49%, var(--ink-2) 50%), linear-gradient(-45deg, transparent 49%, var(--ink-2) 50%);
+  background-position:calc(0% + 18px) 55%, calc(0% + 24px) 55%; background-size:6px 6px; background-repeat:no-repeat; }
+.f-row input:focus,.f-row select:focus{ outline:none; border-color:var(--orange); box-shadow:0 0 0 3px var(--orange-soft); }
+.f-row:has(input:focus) label, .f-row:has(select:focus) label{ color:var(--orange); }
+#consult .btn-wa{ justify-content:center; width:100%; font-size:1.08rem; }
+.form-note{ text-align:center; font-size:.85rem; color:var(--ink-3); }
+@media (max-width:767px){ #consult .form-sheet{ transform:none; } }
+
+/* ---------- CONTACT : full title block ---------- */
+#contact .tblock-big{
+  border:2px solid var(--ink); background:var(--sheet); box-shadow:var(--shadow-obj);
+}
+.tb-head{
+  display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;
+  border-bottom:2px solid var(--ink); padding:1.1rem 1.5rem;
+}
+.tb-head h2{ font-size:clamp(1.3rem, 3vw, 1.9rem); font-weight:900; }
+.tb-head .mono{ font-size:.7rem; color:var(--orange); direction:ltr; }
+.tb-grid{ display:grid; grid-template-columns:repeat(3, 1fr); }
+.tb-grid > div{
+  padding:1.1rem 1.5rem; border-inline-start:1px solid var(--hair-2); border-top:1px solid var(--hair-2);
+}
+.tb-grid > div:nth-child(3n+1){ border-inline-start:none; }
+.tb-grid > div:nth-child(-n+3){ border-top:none; }
+.tb-grid b{ display:block; font-family:var(--font-mono); font-size:.64rem; font-weight:600; color:var(--ink-3); margin-bottom:.25rem; }
+.tb-grid span, .tb-grid a{ font-weight:700; font-size:1.02rem; }
+.tb-grid a{ transition:color .3s; }
+.tb-grid a:hover{ color:var(--orange); }
+@media (max-width:820px){
+  .tb-grid{ grid-template-columns:1fr; }
+  .tb-grid > div{ border-inline-start:none !important; border-top:1px solid var(--hair-2) !important; }
+  .tb-grid > div:first-child{ border-top:none !important; }
+}
+.contact-ctas{ display:flex; flex-wrap:wrap; gap:1rem; margin-top:2rem; justify-content:center; }
+
+/* ---------- Footer ---------- */
+footer{
+  background:var(--ink); color:#c9c9cf; padding:3rem 0 2rem; margin-top:2rem;
+  border-top:4px solid var(--orange);
+}
+.foot-grid{ display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; align-items:flex-start; }
+.foot-brand .brand-ar{ color:#fff; font-size:1.2rem; }
+.foot-brand .brand-en{ color:var(--orange); }
+.foot-brand p{ font-size:.88rem; margin-top:.6rem; max-width:34ch; }
+.foot-links{ display:grid; gap:.4rem; font-size:.92rem; }
+.foot-links a:hover{ color:#fff; }
+.foot-x{ display:inline-flex; align-items:center; gap:.5rem; }
+.foot-x svg{ width:16px; height:16px; fill:currentColor; }
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14); margin-top:2.2rem; padding-top:1.2rem;
+  display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap;
+  font-size:.82rem; color:#8e8e96;
+}
+.foot-bottom a{ color:#c9c9cf; font-weight:600; }
+.foot-bottom a:hover{ color:var(--orange); }
+.foot-mono{ font-family:var(--font-mono); font-size:.64rem; letter-spacing:.3em; direction:ltr; }
+
+/* ---------- FAB + mobile bar ---------- */
+#fab{
+  position:fixed; inset-block-end:26px; inset-inline-start:26px; z-index:1150;
+  width:60px; height:60px; border-radius:50%; background:var(--orange); color:#fff;
+  display:grid; place-items:center; box-shadow:0 12px 30px rgba(242,90,5,.45);
+  transition:transform .45s var(--ease-spring);
+}
+#fab svg{ width:28px; height:28px; }
+#fab::after{
+  content:""; position:absolute; inset:-6px; border-radius:50%;
+  border:2px solid var(--orange); opacity:.6;
+  animation:fabpulse 2.4s var(--ease-out) infinite;
+}
+#fab:hover{ transform:translateY(-4px) scale(1.05); }
+@keyframes fabpulse{ 0%{ transform:scale(.85); opacity:.7; } 70%{ transform:scale(1.25); opacity:0; } 100%{ opacity:0; } }
+@media (prefers-reduced-motion: reduce){ #fab::after{ animation:none; opacity:0; } }
+#mbar{
+  position:fixed; inset-block-end:0; inset-inline:0; z-index:1160; display:none;
+  grid-template-columns:1fr 1fr; border-top:1.5px solid var(--ink);
+}
+#mbar a{
+  display:flex; align-items:center; justify-content:center; gap:.5rem;
+  padding:.95rem .6rem calc(.95rem + env(safe-area-inset-bottom)); font-weight:700; font-size:.98rem;
+}
+#mbar a svg{ width:20px; height:20px; flex:none; }
+#mbar .m-wa{ background:var(--orange); color:#fff; }
+#mbar .m-tel{ background:var(--ink); color:#fff; }
+@media (max-width:767px){
+  #mbar{ display:grid; }
+  #fab{ display:none; }
+  body{ padding-bottom:64px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader" role="status" aria-label="جار التحميل">
+  <div class="pre-sheet">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path class="pre-draw" d="M14 86 V30 H50 V14 H86 V86 Z"/>
+      <path class="pre-draw o" d="M14 58 H50 M50 86 V30 M62 30 H86"/>
+    </svg>
+    <div class="pre-name">مكتب باتك للاستشارات المعمارية</div>
+    <div class="pre-en">BATIC</div>
+  </div>
+</div>
+
+<!-- T-square ruler + progress -->
+<div class="ruler" aria-hidden="true"><div id="prog"></div></div>
+<div class="thead" aria-hidden="true"></div>
+
+<!-- Nav -->
+<nav id="nav" aria-label="التنقل الرئيسي">
+  <div class="container nav-in">
+    <a href="#hero" class="brand" aria-label="مكتب باتك، الرئيسية">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" fill="#232326"/>
+        <rect x="6" y="6" width="20" height="20" fill="none" stroke="#f25a05" stroke-width="2.5"/>
+        <path d="M6 20h20M14 6v26" stroke="#f25a05" stroke-width="1.5"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-ar">باتك للاستشارات المعمارية</span>
+        <span class="brand-en">BATIC ARCH</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">عن المكتب</a>
+      <a href="#services">جدول اللوحات</a>
+      <a href="#fields">مجالات العمل</a>
+      <a href="#method">منهجيتنا</a>
+      <a href="#reviews">تقييمات قوقل</a>
+      <a href="#contact">تواصل</a>
+    </div>
+    <a class="nav-phone ltr" href="tel:+966503505612">050 350 5612</a>
+    <button id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div id="menu" aria-hidden="true">
+  <div>
+    <ul>
+      <li><a class="mlink" href="#about">عن المكتب</a></li>
+      <li><a class="mlink" href="#services">جدول اللوحات</a></li>
+      <li><a class="mlink" href="#fields">مجالات العمل</a></li>
+      <li><a class="mlink" href="#method">منهجيتنا</a></li>
+      <li><a class="mlink" href="#reviews">تقييمات قوقل</a></li>
+      <li><a class="mlink" href="#faq">أسئلة شائعة</a></li>
+      <li><a class="mlink" href="#contact">تواصل</a></li>
+    </ul>
+    <div class="menu-meta">
+      <span class="ltr">050 350 5612</span> · شارع ابن الطفيل، الرياض
+    </div>
+    <a class="menu-wa" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">استشارة عبر واتساب</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-sheet">
+        <span class="tape t1" aria-hidden="true"></span>
+        <span class="tape t2" aria-hidden="true"></span>
+        <div class="sheet-topline" aria-hidden="true">
+          <span><b>BATIC</b> ARCHITECTS &amp; ENGINEERS</span>
+          <span>SHEET <b>A-001</b></span>
+          <span>SCALE 1:100</span>
+          <span>IBN AT TUFAIL ST · RIYADH</span>
+        </div>
+        <span class="eyebrow hero-eyebrow"><i></i> مكتب استشارات معمارية · حي المصيف، الرياض</span>
+        <h1>تصميمات معمارية وإنشائية <span class="circwrap">متميزة
+          <svg viewBox="0 0 260 90" aria-hidden="true" preserveAspectRatio="none">
+            <path pathLength="100" d="M18 46 C34 10, 224 4, 246 36 C254 66, 74 88, 24 66 C10 59, 14 50, 30 44"/>
+          </svg></span>
+        </h1>
+        <div class="hero-note">
+          <svg viewBox="0 0 40 26" aria-hidden="true"><path d="M36 22 C24 20, 12 16, 7 5 M7 5 l-3.5 7 M7 5 l7.5 2"/></svg>
+          <span>هذا وصف عميل موثق على خرائط Google، وليس وصفنا لأنفسنا</span>
+        </div>
+        <p class="hero-lead">
+          على طاولة الرسم في باتك تتحول فكرتك إلى مخطط معتمد: تصميم معماري وداخلي يقود المشروع،
+          تصاميم إنشائية وفق كود البناء السعودي SBC، ومتابعة كاملة حتى صدور رخصة البناء.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A8%D8%AF%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.1.9.86-3.02-.2-.31a8.2 8.2 0 1 1 6.94 3.77Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7.59.26 1.05.4 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+            ابدأ استشارتك عبر واتساب
+          </a>
+          <a class="btn btn-ghost" href="tel:+966503505612">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l2-4-4.5-1.5L15 16a12 12 0 0 1-7-7l1.5-1.5L8 3 4 5Z" stroke-linejoin="round"/></svg>
+            <span class="ltr">050 350 5612</span>
+          </a>
+        </div>
+        <div class="sheet-foot" aria-hidden="true">
+          <span>OFFICE: <b>باتك للاستشارات المعمارية</b></span>
+          <span>RATING: <b><span class="num" data-count="4.5" data-dec="1">0.0</span>/5 · <span class="num" data-count="11">0</span> GOOGLE REVIEWS</b></span>
+          <span>OPENS: <b>08:00</b></span>
+        </div>
+      </div>
+
+      <div class="hero-side" aria-hidden="true">
+        <svg class="tool tool-tri" viewBox="0 0 200 174" aria-hidden="true">
+          <path d="M6 168 L194 168 L100 6 Z" fill="rgba(255,255,255,.5)" stroke="#232326" stroke-width="3"/>
+          <path d="M56 138 L144 138 L100 62 Z" fill="var(--paper)" stroke="#232326" stroke-width="2"/>
+          <path d="M14 160 h172 M100 14 L20 152 M100 14 L180 152" stroke="rgba(35,35,38,.35)" stroke-width="1"/>
+          <circle cx="100" cy="152" r="3" fill="#f25a05"/>
+        </svg>
+        <svg class="tool tool-pencil" viewBox="0 0 300 26" aria-hidden="true">
+          <rect x="46" y="5" width="216" height="16" fill="#f25a05"/>
+          <rect x="46" y="5" width="216" height="5" fill="rgba(255,255,255,.28)"/>
+          <path d="M46 5 L10 13 L46 21 Z" fill="#e8d3a8"/>
+          <path d="M22 10.4 L10 13 L22 15.6 Z" fill="#232326"/>
+          <rect x="262" y="5" width="10" height="16" fill="#9a9aa2"/>
+          <rect x="272" y="6.5" width="20" height="13" rx="4" fill="#d97b98"/>
+        </svg>
+        <div class="loc-note">
+          <span class="pin" aria-hidden="true"></span>
+          <b>PLUS CODE: QM3H+Q3</b>
+          موقعنا على الخريطة: شارع ابن الطفيل، حي المصيف، الرياض 12465
+        </div>
+        <div class="coffee" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- trust strip -->
+<div class="truststrip reveal">
+  <div class="container">
+    <span><i></i> معتمد لدى الأمانة والجهات المختصة</span>
+    <span><i></i> وفق كود البناء السعودي SBC</span>
+    <span><i></i> تقييم <span class="num">4.5</span> من <span class="num">11</span> تقييم على قوقل</span>
+    <span><i></i> تصميم معماري وداخلي وإنشائي</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-copy">
+        <div class="sec-head reveal">
+          <span class="sec-num">01 / ABOUT</span>
+          <h2>مكتب معماري، قبل أي شيء آخر</h2>
+        </div>
+        <p class="reveal">
+          باتك مكتب <strong>استشارات معمارية</strong> يعمل من شارع ابن الطفيل في حي المصيف بالرياض.
+          تخصصنا الأساسي هو العمارة نفسها: <strong>التصميم المعماري والداخلي</strong> الذي تُبنى عليه
+          التصاميم الإنشائية وملفات الرخص، لا العكس.
+        </p>
+        <p class="reveal d1">
+          نحمل اسمين على اللوحة نفسها: <strong>باتك</strong> بالعربية و<strong><span class="ltr mono">BATIC</span></strong> باللاتينية،
+          والتوقيع واحد: لوحات مدروسة تصل الأمانة جاهزة للاعتماد من أول تسليم، وعميل يعرف
+          في أي مرحلة يقف مشروعه دائمًا.
+        </p>
+        <ul class="spec-list">
+          <li class="reveal"><span class="mono">A</span> التصميم المعماري يقود المشروع، والإنشائي والرخص تُبنى عليه بتسلسل واضح.</li>
+          <li class="reveal d1"><span class="mono">B</span> لوحات متوافقة مع كود البناء السعودي SBC واشتراطات أمانة منطقة الرياض.</li>
+          <li class="reveal d2"><span class="mono">C</span> تواصل مباشر عبر واتساب، من جلسة الاسكتش الأولى حتى تسليم اللوحة الأخيرة.</li>
+        </ul>
+      </div>
+
+      <div class="bwrap reveal">
+        <div class="bframe">
+          <svg viewBox="0 0 340 430" aria-labelledby="btitle" role="img">
+            <title id="btitle">واجهة مبنى تتحول من مخطط شبكي إلى كتلة مصمتة مع التمرير</title>
+            <defs>
+              <clipPath id="bshape">
+                <path d="M60 400 V150 H150 V90 H240 L240 60 H280 V400 Z"/>
+              </clipPath>
+              <linearGradient id="bgrad" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#3a3a40"/>
+                <stop offset=".72" stop-color="#232326"/>
+                <stop offset=".73" stop-color="#f25a05"/>
+                <stop offset="1" stop-color="#f25a05"/>
+              </linearGradient>
+            </defs>
+            <!-- fill that rises with scroll -->
+            <g clip-path="url(#bshape)">
+              <rect class="bfill" x="55" y="55" width="230" height="350" fill="url(#bgrad)" opacity=".92"/>
+            </g>
+            <!-- wireframe -->
+            <g fill="none" stroke="#232326" stroke-width="2">
+              <path d="M60 400 V150 H150 V90 H240 L240 60 H280 V400 Z"/>
+              <path d="M60 340 H280 M60 280 H280 M60 220 H280 M150 160 H280 M150 100 H240" stroke-width="1.2" opacity=".65"/>
+              <path d="M100 400 V150 M195 400 V90 M240 400 V60" stroke-width="1.2" opacity=".65"/>
+              <path d="M75 380 h14 M75 356 h14 M118 380 h14 M118 356 h14 M165 380 h14 M165 356 h14 M210 380 h14 M210 356 h14 M255 380 h14 M255 356 h14" stroke-width="1.6" opacity=".8"/>
+            </g>
+            <!-- dimension lines -->
+            <g stroke="#8a8a90" stroke-width="1" fill="none">
+              <path d="M60 412 V420 M280 412 V420 M60 416 H280"/>
+              <path d="M64 413 l-6 3 6 3 M276 413 l6 3-6 3"/>
+              <path d="M296 60 H304 M296 400 H304 M300 60 V400"/>
+              <path d="M297 66 l3-8 3 8 M297 394 l3 8 3-8"/>
+            </g>
+            <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#57575d">
+              <text x="170" y="428" text-anchor="middle" direction="ltr">22.00 m</text>
+              <text x="318" y="235" text-anchor="middle" transform="rotate(90 318 235)" direction="ltr">34.00 m</text>
+              <text x="34" y="150" text-anchor="middle" direction="ltr" fill="#f25a05">EL.A</text>
+            </g>
+          </svg>
+          <div class="bcap">
+            <span>ELEVATION A · <b>WIREFRAME TO CONCRETE</b></span>
+            <span>من المخطط إلى الكتلة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tblock reveal" style="margin-top:3rem" aria-label="لوحة بيانات">
+      <div><b>OFFICE</b><span>مكتب باتك للاستشارات المعمارية</span></div>
+      <div><b>DISCIPLINE</b><span>مهندس استشاري · عمارة</span></div>
+      <div><b>LOCATION</b><span>شارع ابن الطفيل، الرياض</span></div>
+      <div><b>PHONE</b><span class="ltr">050 350 5612</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">02 / SHEET INDEX</span>
+      <h2>جدول اللوحات: خدماتنا</h2>
+      <p>مرتبة كما يطلبها عملاؤنا فعلًا: العمارة أولًا، ثم ما يُبنى عليها.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="svc-top"><span class="svc-no">A-01</span><span class="rev-tri">1</span></div>
+        <h3>التصميم المعماري</h3>
+        <p>مساقط وواجهات لفلل ومبانٍ سكنية وتجارية، تُدرس من الموقع والتوجيه قبل أول خط، وتخرج لوحات جاهزة للاعتماد.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>SCALE 1:100</span></div>
+      </article>
+      <article class="svc reveal d1">
+        <div class="svc-top"><span class="svc-no">A-02</span><span class="rev-tri">1</span></div>
+        <h3>التصميم الداخلي</h3>
+        <p>توزيع فراغات ومواد وإضاءة بلوحات تنفيذية واضحة، ليصل المقاول إلى النتيجة نفسها التي رأيتها على الطاولة.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>SCALE 1:50</span></div>
+      </article>
+      <article class="svc reveal d2">
+        <div class="svc-top"><span class="svc-no">S-01</span><span class="rev-tri">1</span></div>
+        <h3>التصاميم الإنشائية</h3>
+        <p>لوحات إنشائية وجداول تسليح متوافقة مع كود البناء السعودي SBC، منسقة مع المعماري بلا تعارضات تنفيذية.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>SBC CODE</span></div>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-top"><span class="svc-no">P-01</span><span class="rev-tri">1</span></div>
+        <h3>رخص البناء</h3>
+        <p>إعداد الملف كاملًا ومتابعته عبر منصة بلدي حتى صدور رخصة البناء، مع معالجة الملاحظات أولًا بأول.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>BALADY</span></div>
+      </article>
+      <article class="svc reveal d1">
+        <div class="svc-top"><span class="svc-no">V-01</span><span class="rev-tri">1</span></div>
+        <h3>الإشراف الهندسي</h3>
+        <p>زيارات موقعية موثقة وتقارير مراحل تربط ما يُنفذ بما رُسم، حتى شهادة إتمام البناء.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>SITE VISITS</span></div>
+      </article>
+      <article class="svc reveal d2">
+        <div class="svc-top"><span class="svc-no">R-01</span><span class="rev-tri">1</span></div>
+        <h3>تقارير فنية وسلامة</h3>
+        <p>فحص وتقييم الوضع القائم للمباني وإصدار التقارير الفنية وشهادات السلامة الإنشائية للجهات الرسمية.</p>
+        <div class="svc-foot"><span>باتك · BATIC</span><span>REPORTS</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIELDS ================= -->
+<section id="fields">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">03 / SCOPE</span>
+      <h2>مجالات نشتغل عليها</h2>
+      <p>صور تعريفية بطبيعة المجالات، وليست مشاريع منسوبة للمكتب.</p>
+    </div>
+    <div class="field-grid">
+      <figure class="fcard reveal">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="fimg"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80&auto=format&fit=crop" alt="فيلا سكنية حديثة" loading="lazy"></div>
+        <figcaption class="flabel"><h3>فلل ومساكن خاصة</h3><span>F-01</span></figcaption>
+      </figure>
+      <figure class="fcard reveal d1">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="fimg"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1200&q=80&auto=format&fit=crop" alt="واجهة مبنى خرسانية حديثة" loading="lazy"></div>
+        <figcaption class="flabel"><h3>واجهات ومبانٍ تجارية</h3><span>F-02</span></figcaption>
+      </figure>
+      <figure class="fcard reveal d2">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="fimg"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80&auto=format&fit=crop" alt="تصميم داخلي لمسكن حديث" loading="lazy"></div>
+        <figcaption class="flabel"><h3>تصميم داخلي</h3><span>F-03</span></figcaption>
+      </figure>
+      <figure class="fcard reveal d3">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="fimg"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80&auto=format&fit=crop" alt="موقع إنشاء تحت الإشراف الهندسي" loading="lazy"></div>
+        <figcaption class="flabel"><h3>إشراف على التنفيذ</h3><span>F-04</span></figcaption>
+      </figure>
+    </div>
+    <p class="field-note reveal">كل مشروع يبدأ عندنا من الورقة نفسها: جلسة اسكتش على طاولة الرسم.</p>
+  </div>
+</section>
+
+<!-- ================= METHOD ================= -->
+<section id="method">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">04 / REVISIONS</span>
+      <h2>مراحل اللوحة: من REV 0 إلى التسليم</h2>
+      <p>نتعامل مع مشروعك كما نتعامل مع لوحة: مراجعات مرقمة، لا وعود عائمة.</p>
+    </div>
+    <div class="rev-line">
+      <div class="rstep reveal" data-rev="R0">
+        <h3><span class="mono">REV 0</span> جلسة الاسكتش</h3>
+        <p>نسمع منك، ونرسم أمامك بدائل أولية على الورق قبل أي التزام. هذه الجلسة تحدد روح المشروع كله.</p>
+      </div>
+      <div class="rstep reveal" data-rev="R1">
+        <h3><span class="mono">REV 1</span> المخطط الابتدائي</h3>
+        <p>مساقط وواجهات أولية للمراجعة معك، وتعديلات موثقة حتى نصل إلى التصور الذي يشبهك.</p>
+      </div>
+      <div class="rstep reveal" data-rev="R2">
+        <h3><span class="mono">REV 2</span> اللوحات التنفيذية</h3>
+        <p>لوحات معمارية وداخلية وإنشائية كاملة بتفاصيلها، متوافقة مع كود البناء السعودي SBC.</p>
+      </div>
+      <div class="rstep reveal" data-rev="R3">
+        <h3><span class="mono">REV 3</span> الاعتماد والرخصة</h3>
+        <p>نجهز الملف ونتابعه عبر منصة بلدي حتى صدور رخصة البناء، ونعالج الملاحظات نيابة عنك.</p>
+      </div>
+      <div class="rstep reveal" data-rev="R4">
+        <h3><span class="mono">REV 4</span> الإشراف والتسليم</h3>
+        <p>زيارات موقعية وتقارير مراحل حتى شهادة الإتمام، لتُبنى اللوحة كما رُسمت تمامًا.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">05 / GOOGLE REVIEWS</span>
+      <h2>مثبت على طاولتنا، من خرائط Google</h2>
+      <p>نعرض النصوص كما نُشرت على صفحة المكتب في خرائط Google، بلا تعديل.</p>
+    </div>
+    <div class="notes">
+      <div class="note note-a reveal">
+        <span class="pin" aria-hidden="true"></span>
+        <blockquote>مكتب للتصميمات المعمارية والإنشائية متميز</blockquote>
+        <cite><span class="gdot mono">G</span> mohamed safwat · تقييم منشور على خرائط Google</cite>
+      </div>
+      <div>
+        <div class="note note-c reveal d1">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="rate-big"><span class="num" data-count="4.5" data-dec="1">0.0</span><small>/5</small></div>
+          <span class="stars" aria-label="تقييم 4.5 من 5">
+            <svg viewBox="0 0 142 26" aria-hidden="true" fill="none" stroke="#232326" stroke-width="1.4">
+              <path d="M13 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L13 18.3 6.5 21.8l1.4-7.1-5.3-5 7.2-.9zM42 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L42 18.3l-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM71 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L71 18.3l-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM100 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1-6.5-3.5-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM129 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1-6.5-3.5-6.5 3.5 1.4-7.1-5.3-5 7.2-.9z"/>
+            </svg>
+            <svg class="fill" viewBox="0 0 142 26" aria-hidden="true" fill="#f25a05">
+              <path d="M13 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L13 18.3 6.5 21.8l1.4-7.1-5.3-5 7.2-.9zM42 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L42 18.3l-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM71 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1L71 18.3l-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM100 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1-6.5-3.5-6.5 3.5 1.4-7.1-5.3-5 7.2-.9zM129 2l3.2 6.8 7.2.9-5.3 5 1.4 7.1-6.5-3.5-6.5 3.5 1.4-7.1-5.3-5 7.2-.9 3.2-6.8v16.3l-6.5 3.5 1.4-7.1"/>
+            </svg>
+          </span>
+          <blockquote>ملخص المراجعات: 4.5 · عدد التعليقات: ١١</blockquote>
+          <cite><span class="gdot mono">G</span> صفحة المكتب على خرائط Google</cite>
+        </div>
+        <div class="note note-b reveal d2">
+          <span class="tape" aria-hidden="true"></span>
+          <h3>ومن الذين قيمونا؟</h3>
+          <blockquote>
+            <span>عبدالرحمن الجابر <span class="num">· مرشد محلي · 45 مراجعة · 34 صورة</span></span>
+            <span>ASH <span class="num">· مرشد محلي · 849 مراجعة · 1,568 صورة</span></span>
+          </blockquote>
+          <cite><span class="gdot mono">G</span> مرشدون محليون معتمدون من قوقل ضمن مقيمي المكتب</cite>
+        </div>
+      </div>
+    </div>
+    <div class="rev-actions reveal">
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=BATIC%20Architect%20%26%20Engineers%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">اطلع على التقييمات في خرائط Google</a>
+      <span class="rev-honest">التقييمات ملك أصحابها، وننقلها بنصها.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">06 / RFI</span>
+      <h2>أسئلة شائعة</h2>
+    </div>
+    <details class="faq-item reveal">
+      <summary>هل تصممون فلل سكنية خاصة؟ <span class="faq-x" aria-hidden="true"></span></summary>
+      <div class="faq-body">نعم، التصميم المعماري للفلل والمساكن الخاصة في صلب تخصصنا، من دراسة الأرض والتوجيه إلى الواجهات والمساقط، مع خيار التصميم الداخلي ضمن الحزمة نفسها.</div>
+    </details>
+    <details class="faq-item reveal">
+      <summary>هل تتابعون إصدار رخصة البناء؟ <span class="faq-x" aria-hidden="true"></span></summary>
+      <div class="faq-body">نعم، نجهز الملف كاملًا ونتابعه عبر منصة بلدي حتى صدور الرخصة، ونتولى الرد على ملاحظات الأمانة وتعديل اللوحات عند الحاجة.</div>
+    </details>
+    <details class="faq-item reveal">
+      <summary>كم يستغرق التصميم المعماري؟ <span class="faq-x" aria-hidden="true"></span></summary>
+      <div class="faq-body">يختلف حسب مساحة المشروع ومتطلباته. في جلسة الاسكتش الأولى نتفق على جدول زمني واضح بمراحل مرقمة REV 0 حتى REV 4، وتعرف موعد كل تسليم مسبقًا.</div>
+    </details>
+    <details class="faq-item reveal">
+      <summary>هل التصميم الداخلي خدمة مستقلة؟ <span class="faq-x" aria-hidden="true"></span></summary>
+      <div class="faq-body">نعم، نقدمه كخدمة مستقلة لمبنى قائم، أو ضمن مشروع التصميم المعماري نفسه، وهو الخيار الأفضل لأن الفراغ الداخلي يُدرس مع المسقط من البداية.</div>
+    </details>
+    <details class="faq-item reveal">
+      <summary>أين مقر المكتب ومتى يبدأ الدوام؟ <span class="faq-x" aria-hidden="true"></span></summary>
+      <div class="faq-body">مقرنا في شارع ابن الطفيل، حي المصيف، الرياض 12465. يبدأ الدوام الساعة ٨ صباحًا، ويصلك ردنا على واتساب خلال ساعات العمل.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= CONSULT FORM ================= -->
+<section id="consult">
+  <div class="container">
+    <div class="form-sheet reveal">
+      <div class="form-head">
+        <h2>طلب فتح لوحة جديدة</h2>
+        <span class="mono">FORM RFQ-01 · BATIC</span>
+      </div>
+      <form id="waForm" novalidate>
+        <div class="f-row">
+          <label for="fname">الاسم</label>
+          <input id="fname" name="name" type="text" required autocomplete="name" placeholder="اسمك الكريم">
+        </div>
+        <div class="f-row">
+          <label for="fphone">رقم الجوال</label>
+          <input id="fphone" name="phone" type="tel" required autocomplete="tel" placeholder="05XXXXXXXX" style="direction:ltr; text-align:end;">
+        </div>
+        <div class="f-row">
+          <label for="ftype">نوع المشروع</label>
+          <select id="ftype" name="type">
+            <option value="فيلا سكنية">فيلا سكنية</option>
+            <option value="عمارة سكنية">عمارة سكنية</option>
+            <option value="مبنى تجاري">مبنى تجاري</option>
+            <option value="تصميم داخلي">تصميم داخلي</option>
+            <option value="إشراف هندسي">إشراف هندسي</option>
+            <option value="استشارة أخرى">استشارة أخرى</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.1.9.86-3.02-.2-.31a8.2 8.2 0 1 1 6.94 3.77Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7.59.26 1.05.4 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+          أرسل الطلب عبر واتساب
+        </button>
+        <p class="form-note">يصلنا طلبك على واتساب مباشرة، ونرد عليك بموعد جلسة الاسكتش.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="tblock-big reveal">
+      <div class="tb-head">
+        <h2>لوحة بيانات المشروع: تواصل معنا</h2>
+        <span class="mono">TITLE BLOCK · SHEET A-100 · 2026</span>
+      </div>
+      <div class="tb-grid">
+        <div><b>OFFICE / المكتب</b><span>مكتب باتك للاستشارات المعمارية</span></div>
+        <div><b>EN NAME</b><span class="ltr mono">BATIC Architect &amp; Engineers</span></div>
+        <div><b>DISCIPLINE / التصنيف</b><span>مهندس استشاري</span></div>
+        <div><b>PHONE / الهاتف</b><a class="ltr" href="tel:+966503505612">050 350 5612</a></div>
+        <div><b>WHATSAPP / واتساب</b><a class="ltr" href="https://wa.me/966503505612" target="_blank" rel="noopener">+966 50 350 5612</a></div>
+        <div><b>X / تويتر</b><a class="ltr" href="https://twitter.com/baticarch" target="_blank" rel="noopener">@baticarch</a></div>
+        <div><b>ADDRESS / العنوان</b><span>شارع ابن الطفيل، حي المصيف، الرياض 12465</span></div>
+        <div><b>PLUS CODE</b><a class="ltr mono" href="https://www.google.com/maps/search/?api=1&query=QM3H%2BQ3%20%D8%A7%D9%84%D9%85%D8%B5%D9%8A%D9%81%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">QM3H+Q3</a></div>
+        <div><b>HOURS / الدوام</b><span>يبدأ الدوام ٨ صباحًا</span></div>
+      </div>
+    </div>
+    <div class="contact-ctas reveal">
+      <a class="btn btn-wa" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.1.9.86-3.02-.2-.31a8.2 8.2 0 1 1 6.94 3.77Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7.59.26 1.05.4 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+        راسلنا على واتساب
+      </a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=BATIC%20Architect%20%26%20Engineers%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">الاتجاهات في خرائط Google</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-ar">مكتب باتك للاستشارات المعمارية</span>
+        <span class="brand-en mono">BATIC ARCHITECT &amp; ENGINEERS</span>
+        <p>استشارات معمارية من شارع ابن الطفيل، حي المصيف، الرياض. تصميم معماري وداخلي، تصاميم إنشائية، رخص وإشراف.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#about">عن المكتب</a>
+        <a href="#services">جدول اللوحات</a>
+        <a href="#reviews">تقييمات قوقل</a>
+        <a href="#contact">تواصل</a>
+        <a class="foot-x" href="https://twitter.com/baticarch" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.4 2h6.5l4.4 5.9L18.9 2Zm-1.1 18.1h1.7L7 3.8H5.2l12.6 16.3Z"/></svg>
+          <span class="ltr">@baticarch</span>
+        </a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>جميع الحقوق محفوظة لمكتب باتك للاستشارات المعمارية</span>
+      <span class="foot-mono">DRAFTED ON THE TABLE · RIYADH</span>
+      <span>صمم بواسطة <a href="https://api.whatsapp.com/send?phone=966505989304" target="_blank" rel="noopener">Ali</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB + mobile bar -->
+<a id="fab" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.1.9.86-3.02-.2-.31a8.2 8.2 0 1 1 6.94 3.77Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7.59.26 1.05.4 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+</a>
+<div id="mbar" aria-hidden="false">
+  <a class="m-wa" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Z"/></svg>
+    واتساب
+  </a>
+  <a class="m-tel" href="tel:+966503505612">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l2-4-4.5-1.5L15 16a12 12 0 0 1-7-7l1.5-1.5L8 3 4 5Z" stroke-linejoin="round"/></svg>
+    اتصال
+  </a>
+</div>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "#batic",
   "name": "مكتب باتك للاستشارات المعمارية",
-  "alternateName": "BATIC Architects & Engineers",
-  "description": "استشارات معمارية وهندسية في الرياض: تصميم معماري، تصميم داخلي، تصاميم إنشائية، إشراف هندسي، وإصدار رخص البناء.",
+  "alternateName": "BATIC Architect & Engineers",
+  "description": "مكتب استشارات معمارية في الرياض: تصميم معماري وداخلي، تصاميم إنشائية، رخص بناء وإشراف هندسي وفق كود البناء السعودي SBC.",
   "telephone": "+966503505612",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "شارع ابن الطفيل",
+    "streetAddress": "شارع ابن الطفيل، حي المصيف",
     "addressLocality": "الرياض",
     "postalCode": "12465",
     "addressCountry": "SA"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 24.7136, "longitude": 46.6753 },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "11" },
-  "priceRange": "$$",
+  "geo": { "@type": "GeoCoordinates", "latitude": 24.7539, "longitude": 46.6786 },
   "areaServed": "الرياض",
-  "sameAs": []
+  "sameAs": ["https://twitter.com/baticarch", "https://x.com/baticarch"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "11" },
+  "knowsAbout": ["التصميم المعماري", "التصميم الداخلي", "التصاميم الإنشائية", "رخص البناء", "الإشراف الهندسي"],
+  "priceRange": "$$"
 }
 </script>
 <script type="application/ld+json">
@@ -35,1137 +1270,169 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "هل يقدم المكتب خدمة إصدار رخص البناء؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "نعم. نتولى إعداد المخططات المطلوبة وتقديمها للجهات المختصة ومتابعة الطلب حتى صدور رخصة البناء، بصفتنا مكتباً هندسياً معتمداً لدى الأمانة والجهات المختصة." }
-    },
-    {
-      "@type": "Question",
-      "name": "هل التصاميم متوافقة مع كود البناء السعودي SBC؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "جميع تصاميمنا المعمارية والإنشائية تُعد وفق اشتراطات كود البناء السعودي SBC ومتطلبات أمانة منطقة الرياض." }
-    },
-    {
-      "@type": "Question",
-      "name": "كم يستغرق إعداد التصميم المعماري؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "المدة تعتمد على نطاق المشروع ومساحته ومتطلباته. بعد جلسة التعرف الأولى نقدم لك جدولاً زمنياً واضحاً بمراحل التسليم قبل بدء العمل." }
-    },
-    {
-      "@type": "Question",
-      "name": "هل تشمل خدماتكم الإشراف على التنفيذ؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "نعم. نقدم إشرافاً هندسياً دورياً على مراحل التنفيذ للتأكد من مطابقة البناء للمخططات المعتمدة وجودة المواد والتنفيذ." }
-    },
-    {
-      "@type": "Question",
-      "name": "كيف أبدأ مشروعي معكم؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "تواصل معنا عبر واتساب على الرقم 0503505612 أو عبر نموذج الاستشارة في الموقع، ونحدد لك موعداً لجلسة تعرف على مشروعك ومتطلباتك." }
-    }
+    { "@type": "Question", "name": "هل تصممون فلل سكنية خاصة؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "نعم، التصميم المعماري للفلل والمساكن الخاصة في صلب تخصصنا، من دراسة الأرض والتوجيه إلى الواجهات والمساقط، مع خيار التصميم الداخلي ضمن الحزمة نفسها." } },
+    { "@type": "Question", "name": "هل تتابعون إصدار رخصة البناء؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "نعم، نجهز الملف كاملًا ونتابعه عبر منصة بلدي حتى صدور الرخصة، ونتولى الرد على ملاحظات الأمانة وتعديل اللوحات عند الحاجة." } },
+    { "@type": "Question", "name": "كم يستغرق التصميم المعماري؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "يختلف حسب مساحة المشروع ومتطلباته. في جلسة الاسكتش الأولى نتفق على جدول زمني واضح بمراحل مرقمة، وتعرف موعد كل تسليم مسبقًا." } },
+    { "@type": "Question", "name": "هل التصميم الداخلي خدمة مستقلة؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "نعم، نقدمه كخدمة مستقلة لمبنى قائم، أو ضمن مشروع التصميم المعماري نفسه." } },
+    { "@type": "Question", "name": "أين مقر المكتب ومتى يبدأ الدوام؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "مقرنا في شارع ابن الطفيل، حي المصيف، الرياض 12465. يبدأ الدوام الساعة ٨ صباحًا." } }
   ]
 }
 </script>
-<style>
-/* ============ NEO-CONCRETE / BATIC ============ */
-:root{
-  --paper:#d8d6d2;
-  --paper-2:#cfccc7;
-  --ink:#2b2a28;
-  --ink-2:#3a3835;
-  --mid:#8f8c86;
-  --accent:#ff5c1f;
-  --accent-deep:#e04a12;
-  --line:2px solid var(--ink);
-  --line-thick:3px solid var(--ink);
-  --ease-hard:cubic-bezier(.85,0,.15,1);
-  --ease-snap:cubic-bezier(.2,0,0,1);
-  --shadow-stack:-6px 6px 0 var(--ink);
-  --shadow-stack-lg:-10px 10px 0 var(--ink);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-  font-family:'Rubik','Segoe UI',Tahoma,sans-serif;
-  background:var(--paper);
-  color:var(--ink);
-  line-height:1.85;
-  font-size:16.5px;
-  overflow-x:clip;
-  letter-spacing:normal;
-}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-ul{list-style:none}
-button{font-family:inherit;cursor:pointer}
-h1,h2,h3{line-height:1.4;font-weight:900;text-wrap:balance}
-.en{
-  font-weight:500;
-  letter-spacing:.22em;
-  text-transform:uppercase;
-  font-size:.72rem;
-  direction:ltr;
-  unicode-bidi:isolate;
-  display:inline-block;
-}
-.num{direction:ltr;unicode-bidi:isolate;font-feature-settings:"locl" 0}
-.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,44px)}
-
-/* exposed grid backdrop */
-.gridbg{position:relative}
-.gridbg::before{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:
-    linear-gradient(to left, color-mix(in oklch, var(--ink), transparent 92%) 1px, transparent 1px);
-  background-size:calc(100%/6) 100%;
-}
-
-/* ============ PRELOADER ============ */
-#preloader{
-  position:fixed;inset:0;z-index:1000;background:var(--ink);
-  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;
-  transition:opacity .5s var(--ease-hard);
-}
-#preloader.done{opacity:0;pointer-events:none}
-.pre-mark{
-  color:var(--paper);font-weight:900;font-size:clamp(2.2rem,7vw,4rem);
-  letter-spacing:.14em;direction:ltr;unicode-bidi:isolate;
-}
-.pre-mark b{color:var(--accent)}
-.pre-bar{width:min(280px,60vw);height:4px;background:var(--ink-2);overflow:hidden}
-.pre-bar i{display:block;height:100%;background:var(--accent);transform-origin:right;animation:preload 1.1s var(--ease-hard) forwards}
-@keyframes preload{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.pre-sub{color:var(--mid);font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;direction:ltr}
-
-/* ============ PROGRESS BAR ============ */
-#prog{
-  position:fixed;top:0;inset-inline:0;height:4px;z-index:900;
-  background:var(--accent);transform:scaleX(0);transform-origin:right;
-}
-
-/* ============ NAV ============ */
-#nav{
-  position:fixed;top:4px;inset-inline:0;z-index:800;
-  background:color-mix(in oklch, var(--paper), transparent 12%);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  border-bottom:var(--line-thick);
-  transition:box-shadow .3s var(--ease-snap);
-}
-#nav.scrolled{box-shadow:0 8px 0 rgba(43,42,40,.12)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.12rem}
-.brand-sq{width:16px;height:16px;background:var(--accent);flex:none}
-.brand .en{font-size:.66rem;color:var(--mid);letter-spacing:.3em}
-.nav-links{display:flex;gap:clamp(12px,2.2vw,30px);font-weight:500;font-size:.95rem}
-.nav-links a{position:relative;padding-block:6px}
-.nav-links a::after{
-  content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--accent);
-  transform:scaleX(0);transform-origin:inline-end;transition:transform .35s var(--ease-hard);
-}
-.nav-links a:hover::after{transform:scaleX(1);transform-origin:inline-start}
-.nav-cta{
-  border:var(--line);background:var(--accent);color:#fff;font-weight:700;font-size:.9rem;
-  padding:10px 20px;box-shadow:-4px 4px 0 var(--ink);
-  transition:transform .25s var(--ease-snap),box-shadow .25s var(--ease-snap);display:inline-block;
-}
-.nav-cta:hover{transform:translate(4px,-4px);box-shadow:-8px 8px 0 var(--ink)}
-#burger{
-  display:none;width:48px;height:48px;border:var(--line);background:var(--paper);
-  position:relative;z-index:950;flex:none;
-}
-#burger span{
-  position:absolute;inset-inline:10px;height:3px;background:var(--ink);
-  transition:transform .35s var(--ease-hard),opacity .2s;
-}
-#burger span:nth-child(1){top:15px}
-#burger span:nth-child(2){top:23px}
-#burger span:nth-child(3){top:31px}
-#burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
-#burger.open span:nth-child(2){opacity:0}
-#burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-#menu{
-  position:fixed;inset:0;z-index:850;background:var(--ink);color:var(--paper);
-  display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,8vw,80px);
-  clip-path:inset(0 0 100% 0);transition:clip-path .5s var(--ease-hard);
-}
-#menu.open{clip-path:inset(0 0 0 0)}
-#menu a{
-  font-size:clamp(1.8rem,7vw,3.2rem);font-weight:900;padding-block:10px;
-  border-bottom:1px solid var(--ink-2);display:flex;align-items:baseline;gap:14px;
-  opacity:0;transform:translateY(24px);transition:opacity .4s var(--ease-snap),transform .4s var(--ease-hard);
-}
-#menu.open a{opacity:1;transform:none}
-#menu.open a:nth-child(1){transition-delay:.12s}
-#menu.open a:nth-child(2){transition-delay:.18s}
-#menu.open a:nth-child(3){transition-delay:.24s}
-#menu.open a:nth-child(4){transition-delay:.3s}
-#menu.open a:nth-child(5){transition-delay:.36s}
-#menu.open a:nth-child(6){transition-delay:.42s}
-#menu a i{font-style:normal;color:var(--accent);font-size:.9rem;font-weight:500;direction:ltr;unicode-bidi:isolate}
-#menu a:hover{color:var(--accent)}
-
-/* ============ HERO ============ */
-#hero{
-  min-height:100dvh;display:grid;align-content:center;
-  padding-block:150px 90px;position:relative;overflow:clip;
-}
-.hero-grid{
-  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,70px);align-items:center;
-}
-.hero-eyebrow{
-  display:inline-flex;align-items:center;gap:10px;border:var(--line);
-  padding:6px 14px;font-size:.8rem;font-weight:700;background:var(--paper-2);
-  margin-block-end:26px;width:max-content;
-}
-.hero-eyebrow .dot{width:9px;height:9px;background:var(--accent);flex:none}
-#hero h1{
-  font-size:clamp(2.5rem,6.4vw,4.9rem);line-height:1.28;letter-spacing:normal;
-  margin-block-end:24px;
-}
-#hero h1 .hl{
-  color:var(--accent);
-  box-shadow:inset 0 -14px 0 color-mix(in oklch, var(--accent), transparent 84%);
-}
-.hero-sub{
-  font-size:clamp(1.02rem,1.6vw,1.2rem);color:var(--ink-2);max-width:56ch;margin-block-end:34px;
-}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-block-end:38px}
-.btn{
-  display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.02rem;
-  padding:15px 28px;border:var(--line-thick);
-  transition:transform .25s var(--ease-snap),box-shadow .25s var(--ease-snap);
-}
-.btn-primary{background:var(--accent);color:#fff;box-shadow:var(--shadow-stack)}
-.btn-primary:hover{transform:translate(5px,-5px);box-shadow:var(--shadow-stack-lg)}
-.btn-ghost{background:transparent;color:var(--ink);box-shadow:var(--shadow-stack)}
-.btn-ghost:hover{transform:translate(5px,-5px);box-shadow:var(--shadow-stack-lg);background:var(--paper-2)}
-.btn svg{flex:none}
-.hero-rating{
-  display:flex;align-items:center;gap:14px;border:var(--line);width:max-content;
-  padding:12px 20px;background:var(--paper-2);box-shadow:var(--shadow-stack);
-}
-.hero-rating .big{font-size:1.9rem;font-weight:900;color:var(--accent);line-height:1}
-.hero-rating small{font-size:.86rem;color:var(--ink-2);line-height:1.5;display:block}
-.stars{color:var(--accent);font-size:.85rem;letter-spacing:2px}
-.hero-media{position:relative}
-.hero-frame{
-  border:var(--line-thick);box-shadow:var(--shadow-stack-lg);overflow:clip;
-  aspect-ratio:4/5;position:relative;background:var(--ink);
-}
-.hero-frame img{
-  width:100%;height:100%;object-fit:cover;
-  animation:kenburns 26s ease-in-out infinite alternate;
-}
-@keyframes kenburns{
-  from{transform:scale(1.05)}
-  to{transform:scale(1.16) translate(-2%,-1.5%)}
-}
-.hero-tag{
-  position:absolute;inset-inline-start:-14px;bottom:34px;z-index:2;
-  background:var(--ink);color:var(--paper);padding:10px 18px;font-size:.78rem;
-  letter-spacing:.22em;direction:ltr;unicode-bidi:isolate;font-weight:500;
-}
-.hero-tag b{color:var(--accent)}
-.hero-coords{
-  margin-block-start:16px;display:flex;justify-content:space-between;font-size:.72rem;
-  color:var(--mid);letter-spacing:.18em;direction:ltr;
-}
-
-/* ============ MARQUEE ============ */
-.marquee{
-  border-block:var(--line-thick);background:var(--ink);color:var(--paper);
-  overflow:clip;padding-block:16px;contain:paint;
-}
-.marquee-track{
-  display:flex;gap:0;width:max-content;direction:ltr;
-  animation:marq 30s linear infinite;
-  will-change:transform;
-}
-.marquee:hover .marquee-track{animation-play-state:paused}
-.marquee-track span{
-  font-size:clamp(1.3rem,3vw,2rem);font-weight:900;letter-spacing:.12em;
-  padding-inline:26px;white-space:nowrap;
-}
-.marquee-track span i{font-style:normal;color:var(--accent)}
-@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* ============ TRUST STRIP ============ */
-#trust{background:var(--paper-2);border-bottom:var(--line-thick)}
-.trust-grid{
-  display:grid;grid-template-columns:repeat(4,1fr);
-}
-.trust-item{
-  padding:26px 20px;display:flex;align-items:center;gap:14px;
-  border-inline-start:var(--line);font-weight:500;font-size:.95rem;line-height:1.6;
-}
-.trust-item:last-child{border-inline-end:var(--line)}
-.trust-item svg{flex:none;color:var(--accent)}
-
-/* ============ SECTION HEAD ============ */
-section{padding-block:clamp(70px,9vw,130px)}
-.sec-head{margin-block-end:clamp(38px,5vw,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.sec-idx{
-  font-size:.78rem;letter-spacing:.3em;color:var(--accent);font-weight:700;
-  direction:ltr;unicode-bidi:isolate;display:block;margin-block-end:12px;
-}
-.sec-title{font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.35}
-.sec-note{max-width:44ch;color:var(--ink-2);font-size:1rem}
-
-/* ============ ABOUT ============ */
-#about .about-grid{
-  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,80px);align-items:center;
-}
-.about-copy p{margin-block-end:18px;color:var(--ink-2)}
-.about-copy p strong{color:var(--ink)}
-.about-points{margin-block-start:26px;display:grid;gap:0;border:var(--line);background:var(--paper-2);box-shadow:var(--shadow-stack)}
-.about-points li{
-  display:flex;gap:14px;align-items:center;padding:14px 18px;font-weight:500;
-}
-.about-points li + li{border-top:var(--line)}
-.about-points .sq{width:10px;height:10px;background:var(--accent);flex:none}
-.about-draw{
-  border:var(--line-thick);background:var(--paper-2);box-shadow:var(--shadow-stack-lg);
-  padding:clamp(18px,3vw,34px);position:relative;contain:paint;
-}
-.about-draw .en{position:absolute;top:14px;inset-inline-start:18px;color:var(--mid)}
-.about-draw svg{width:100%;height:auto;display:block}
-.draw path,.draw line,.draw rect{
-  fill:none;stroke:var(--ink);stroke-width:2;
-  stroke-dasharray:1;stroke-dashoffset:1;
-}
-.draw .acc{stroke:var(--accent);stroke-width:3}
-.visible .draw path,.visible .draw line,.visible .draw rect{
-  transition:stroke-dashoffset 2.2s var(--ease-hard);
-  stroke-dashoffset:0;
-}
-.visible .draw .d2{transition-delay:.4s}
-.visible .draw .d3{transition-delay:.8s}
-.visible .draw .d4{transition-delay:1.2s}
-
-/* ============ SERVICES ============ */
-#services{background:var(--ink);color:var(--paper)}
-#services .sec-title{color:var(--paper)}
-#services .sec-note{color:var(--mid)}
-.srv-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px);
-}
-.srv-card{
-  border:2px solid var(--paper);padding:clamp(22px,2.6vw,32px);background:var(--ink);
-  box-shadow:-6px 6px 0 var(--accent);
-  transition:transform .28s var(--ease-snap),box-shadow .28s var(--ease-snap),background .28s;
-  position:relative;
-}
-.srv-card:hover{transform:translate(5px,-5px);box-shadow:-11px 11px 0 var(--accent);background:var(--ink-2)}
-.srv-card .idx{
-  font-size:.74rem;letter-spacing:.26em;color:var(--accent);font-weight:700;
-  direction:ltr;unicode-bidi:isolate;display:block;margin-block-end:16px;
-}
-.srv-card svg{color:var(--accent);margin-block-end:16px}
-.srv-card h3{font-size:1.22rem;margin-block-end:10px;color:var(--paper)}
-.srv-card p{font-size:.94rem;color:var(--mid);line-height:1.8}
-
-/* ============ FIELDS / HORIZONTAL STRIP ============ */
-#fields{overflow:clip;contain:paint}
-.strip-hint{
-  display:flex;align-items:center;gap:10px;color:var(--mid);font-size:.85rem;
-  font-weight:500;margin-block-end:18px;
-}
-.strip-hint .arr{color:var(--accent);font-weight:900;animation:nudge 1.6s var(--ease-hard) infinite}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-8px)}}
-.strip{
-  display:flex;gap:clamp(16px,2vw,26px);overflow-x:auto;
-  scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
-  padding-block:14px 26px;padding-inline:4px 14px;
-  scrollbar-color:var(--accent) var(--paper-2);
-  contain:paint;
-}
-.strip::-webkit-scrollbar{height:10px}
-.strip::-webkit-scrollbar-track{background:var(--paper-2);border:1px solid var(--ink)}
-.strip::-webkit-scrollbar-thumb{background:var(--accent);border:1px solid var(--ink)}
-.panel{
-  flex:0 0 min(78vw,420px);scroll-snap-align:start;
-  border:var(--line-thick);background:var(--paper-2);box-shadow:var(--shadow-stack);
-  transition:transform .3s var(--ease-snap),box-shadow .3s var(--ease-snap);
-}
-.panel:hover{transform:translate(5px,-5px);box-shadow:var(--shadow-stack-lg)}
-.panel figure{aspect-ratio:4/3;overflow:clip;border-bottom:var(--line-thick);margin:0;background:var(--ink)}
-.panel img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease-hard);filter:grayscale(28%) contrast(1.04)}
-.panel:hover img{transform:scale(1.06);filter:grayscale(0%)}
-.panel-body{padding:20px 22px}
-.panel-body .idx{
-  font-size:.72rem;letter-spacing:.3em;color:var(--accent);font-weight:700;
-  direction:ltr;unicode-bidi:isolate;display:block;margin-block-end:8px;
-}
-.panel-body h3{font-size:1.18rem;margin-block-end:6px}
-.panel-body p{font-size:.9rem;color:var(--ink-2);line-height:1.7}
-.strip-note{font-size:.82rem;color:var(--mid);margin-block-start:6px}
-
-/* ============ METHOD / TIMELINE ============ */
-#method{background:var(--paper-2);border-block:var(--line-thick)}
-.steps{display:grid;gap:0;border:var(--line-thick);background:var(--paper);box-shadow:var(--shadow-stack-lg)}
-.step{
-  display:grid;grid-template-columns:96px 1fr;border-bottom:var(--line);
-}
-.step:last-child{border-bottom:0}
-.step-no{
-  display:grid;place-items:center;border-inline-end:var(--line);
-  font-weight:900;font-size:1.5rem;color:var(--accent);background:var(--paper-2);
-  direction:ltr;unicode-bidi:isolate;
-}
-.step-body{padding:24px 26px}
-.step-body h3{font-size:1.16rem;margin-block-end:6px}
-.step-body p{font-size:.95rem;color:var(--ink-2)}
-
-/* ============ FAQ ============ */
-.faq-list{display:grid;gap:16px;max-width:860px}
-.faq-list details{
-  border:var(--line-thick);background:var(--paper-2);box-shadow:var(--shadow-stack);
-  transition:box-shadow .25s var(--ease-snap);
-}
-.faq-list details[open]{box-shadow:var(--shadow-stack-lg)}
-.faq-list summary{
-  cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;font-size:1.05rem;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-}
-.faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary::after{
-  content:"+";font-size:1.5rem;font-weight:500;color:var(--accent);line-height:1;
-  transition:transform .3s var(--ease-hard);flex:none;
-}
-.faq-list details[open] summary::after{transform:rotate(45deg)}
-.faq-list details p{padding:0 22px 20px;color:var(--ink-2);font-size:.98rem}
-
-/* ============ CONSULT FORM ============ */
-#consult{background:var(--ink);color:var(--paper)}
-#consult .sec-title{color:var(--paper)}
-.consult-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
-.consult-side p{color:var(--mid);margin-block-end:22px}
-.consult-side .hero-rating{background:var(--ink-2);border-color:var(--paper);box-shadow:-6px 6px 0 var(--accent)}
-.consult-side .hero-rating small{color:var(--mid)}
-.cform{
-  display:grid;gap:18px;border:2px solid var(--paper);padding:clamp(22px,3vw,36px);
-  background:var(--ink-2);box-shadow:-8px 8px 0 var(--accent);
-}
-.cform label{font-weight:700;font-size:.92rem;display:grid;gap:8px}
-.cform input,.cform select{
-  font-family:inherit;font-size:1rem;padding:13px 16px;border:var(--line);
-  background:var(--paper);color:var(--ink);width:100%;border-radius:0;
-  appearance:none;-webkit-appearance:none;
-}
-.cform input:focus,.cform select:focus{outline:3px solid var(--accent);outline-offset:2px}
-.cform .btn-primary{justify-content:center;width:100%;border-color:var(--paper)}
-.cform small{color:var(--mid);font-size:.8rem;text-align:center}
-
-/* ============ CONTACT ============ */
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px)}
-.contact-card{
-  border:var(--line-thick);background:var(--paper-2);padding:26px;box-shadow:var(--shadow-stack);
-  transition:transform .25s var(--ease-snap),box-shadow .25s var(--ease-snap);
-}
-.contact-card:hover{transform:translate(4px,-4px);box-shadow:var(--shadow-stack-lg)}
-.contact-card svg{color:var(--accent);margin-block-end:14px}
-.contact-card h3{font-size:1.1rem;margin-block-end:6px}
-.contact-card p{color:var(--ink-2);font-size:.96rem}
-.contact-card a{font-weight:700;border-bottom:3px solid var(--accent)}
-
-/* ============ FOOTER ============ */
-footer{background:var(--ink);color:var(--paper);border-top:6px solid var(--accent);padding-block:46px 120px}
-.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;align-items:center}
-.foot-brand{font-weight:900;font-size:1.3rem;display:flex;align-items:center;gap:12px}
-.foot-nap{color:var(--mid);font-size:.9rem;line-height:1.9}
-.foot-nap b{color:var(--paper)}
-.foot-credit{font-size:.85rem;color:var(--mid)}
-.foot-credit a{color:var(--accent);font-weight:700}
-
-/* ============ FAB + MOBILE BAR ============ */
-#fab{
-  position:fixed;bottom:26px;inset-inline-start:26px;z-index:700;
-  width:62px;height:62px;background:#25d366;border:var(--line-thick);
-  display:grid;place-items:center;box-shadow:-5px 5px 0 var(--ink);
-  transition:transform .25s var(--ease-snap),box-shadow .25s var(--ease-snap);
-}
-#fab:hover{transform:translate(4px,-4px);box-shadow:-9px 9px 0 var(--ink)}
-#fab::before{
-  content:"";position:absolute;inset:-8px;border:2px solid #25d366;
-  animation:fabpulse 2s var(--ease-hard) infinite;pointer-events:none;
-}
-@keyframes fabpulse{
-  0%{transform:scale(.85);opacity:0}
-  40%{opacity:.9}
-  100%{transform:scale(1.18);opacity:0}
-}
-#mbar{
-  display:none;position:fixed;bottom:0;inset-inline:0;z-index:750;
-  border-top:var(--line-thick);
-}
-#mbar a{
-  flex:1;display:flex;align-items:center;justify-content:center;gap:10px;
-  padding:16px 10px;font-weight:700;font-size:1rem;
-}
-#mbar .wa{background:#25d366;color:#fff}
-#mbar .call{background:var(--ink);color:var(--paper)}
-
-/* ============ REVEAL ============ */
-.reveal{opacity:0;transform:translateY(44px)}
-.reveal.visible{
-  opacity:1;transform:none;
-  transition:opacity .7s var(--ease-snap),transform .7s var(--ease-hard);
-}
-.reveal.d1.visible{transition-delay:.08s}
-.reveal.d2.visible{transition-delay:.16s}
-.reveal.d3.visible{transition-delay:.24s}
-.reveal.d4.visible{transition-delay:.32s}
-.reveal.d5.visible{transition-delay:.4s}
-
-@media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
-  .reveal{opacity:1 !important;transform:none !important}
-  html{scroll-behavior:auto}
-}
-
-/* ============ RESPONSIVE ============ */
-@media (max-width: 1024px){
-  .srv-grid{grid-template-columns:repeat(2,1fr)}
-  .trust-grid{grid-template-columns:repeat(2,1fr)}
-  .trust-item:nth-child(2){border-inline-end:var(--line)}
-  .contact-grid{grid-template-columns:1fr}
-}
-@media (max-width: 880px){
-  .hero-grid,#about .about-grid,.consult-grid{grid-template-columns:1fr}
-  .hero-media{order:-1;max-width:520px}
-  .hero-frame{aspect-ratio:16/10}
-  .nav-links,.nav-cta{display:none}
-  #burger{display:block}
-  #hero{padding-block:130px 70px}
-}
-@media (max-width: 768px){
-  body{padding-bottom:60px;font-size:16px}
-  #fab{display:none}
-  #mbar{display:flex}
-  footer{padding-block:40px 90px}
-  .srv-grid{grid-template-columns:1fr}
-  .trust-grid{grid-template-columns:1fr}
-  .trust-item{border-inline-end:var(--line)}
-  .step{grid-template-columns:64px 1fr}
-  .step-no{font-size:1.15rem}
-}
-</style>
-</head>
-<body>
-
-<!-- PRELOADER -->
-<div id="preloader" aria-hidden="true">
-  <div class="pre-mark">BAT<b>I</b>C</div>
-  <div class="pre-bar"><i></i></div>
-  <div class="pre-sub">ARCHITECTS + ENGINEERS</div>
-</div>
-
-<!-- PROGRESS -->
-<div id="prog" aria-hidden="true"></div>
-
-<!-- NAV -->
-<header id="nav">
-  <div class="wrap nav-in">
-    <a href="#hero" class="brand" aria-label="مكتب باتك للاستشارات المعمارية">
-      <span class="brand-sq" aria-hidden="true"></span>
-      <span>باتك <span class="en">BATIC</span></span>
-    </a>
-    <nav class="nav-links" aria-label="التنقل الرئيسي">
-      <a href="#about">عن المكتب</a>
-      <a href="#services">الخدمات</a>
-      <a href="#fields">مجالات الأعمال</a>
-      <a href="#method">منهجيتنا</a>
-      <a href="#faq">الأسئلة الشائعة</a>
-      <a href="#contact">تواصل</a>
-    </nav>
-    <a class="nav-cta" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener">استشارة واتساب</a>
-    <button id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- FULLSCREEN MENU -->
-<nav id="menu" aria-label="قائمة الجوال">
-  <a href="#about"><i>01</i> عن المكتب</a>
-  <a href="#services"><i>02</i> الخدمات</a>
-  <a href="#fields"><i>03</i> مجالات الأعمال</a>
-  <a href="#method"><i>04</i> منهجيتنا</a>
-  <a href="#faq"><i>05</i> الأسئلة الشائعة</a>
-  <a href="#contact"><i>06</i> تواصل</a>
-</nav>
-
-<main>
-
-<!-- HERO -->
-<section id="hero" class="gridbg">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="hero-eyebrow reveal">
-          <span class="dot" aria-hidden="true"></span>
-          استشارات معمارية وهندسية · الرياض
-        </div>
-        <h1 class="reveal d1">من الفكرة إلى رخصة البناء، <span class="hl">تصميم يُنفَّذ كما رُسم</span></h1>
-        <p class="hero-sub reveal d2">مكتب باتك للاستشارات المعمارية يقدم التصميم المعماري والداخلي، التصاميم الإنشائية، الإشراف الهندسي، وإصدار الرخص، وفق كود البناء السعودي SBC وبمعايير معتمدة لدى الأمانة والجهات المختصة.</p>
-        <div class="hero-ctas reveal d3">
-          <a class="btn btn-primary" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A8%D8%A7%D8%AA%D9%83" target="_blank" rel="noopener">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .8-.1 1.4z"/></svg>
-            احجز استشارتك عبر واتساب
-          </a>
-          <a class="btn btn-ghost" href="tel:0503505612"><span class="num">0503 505 612</span> اتصل</a>
-        </div>
-        <div class="hero-rating reveal d4">
-          <span class="big num" id="rateNum" data-target="4.5">0.0</span>
-          <span>
-            <span class="stars" aria-hidden="true">★★★★½</span>
-            <small><span class="num">4.5</span> من <span class="num">11</span> تقييم على قوقل</small>
-          </span>
-        </div>
-      </div>
-      <div class="hero-media reveal d2">
-        <div class="hero-frame">
-          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1600&q=80&auto=format&fit=crop" alt="واجهة معمارية خرسانية حديثة" fetchpriority="high">
-        </div>
-        <div class="hero-tag">BATIC <b>/</b> RIYADH <b>/</b> EST. IBN AL-TUFAIL ST.</div>
-        <div class="hero-coords"><span>24.71 N</span><span>ARCH + ENG</span><span>46.67 E</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track" id="marqTrack">
-    <span>BATIC <i>◆</i> ARCHITECTS <i>◆</i> ENGINEERS <i>◆</i> RIYADH <i>◆</i> SBC CODE <i>◆</i> DESIGN <i>◆</i> SUPERVISION <i>◆</i> PERMITS <i>◆</i> </span><span>BATIC <i>◆</i> ARCHITECTS <i>◆</i> ENGINEERS <i>◆</i> RIYADH <i>◆</i> SBC CODE <i>◆</i> DESIGN <i>◆</i> SUPERVISION <i>◆</i> PERMITS <i>◆</i> </span>
-  </div>
-</div>
-
-<!-- TRUST STRIP -->
-<div id="trust">
-  <div class="wrap">
-    <div class="trust-grid">
-      <div class="trust-item">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-5"/><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/></svg>
-        معتمدون لدى الأمانة والجهات المختصة
-      </div>
-      <div class="trust-item">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M9 3v18"/></svg>
-        تصاميم وفق كود البناء السعودي SBC
-      </div>
-      <div class="trust-item">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l2.9 6.3 6.6.7-5 4.5 1.4 6.5L12 16.7 6.1 20l1.4-6.5-5-4.5 6.6-.7z"/></svg>
-        <span><span class="num">4.5</span> من <span class="num">11</span> تقييم على قوقل</span>
-      </div>
-      <div class="trust-item">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        شارع ابن الطفيل، الرياض <span class="num">12465</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">01 / ABOUT</span>
-        <h2 class="sec-title">مكتب هندسي يرى المخطط قبل أن يُبنى</h2>
-      </div>
-      <p class="sec-note">استشارات معمارية وهندسية في الرياض تجمع بين دقة الحسابات ووضوح التصميم.</p>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy reveal d1">
-        <p><strong>مكتب باتك للاستشارات المعمارية · BATIC Architects & Engineers</strong> مكتب استشارات معمارية وهندسية في الرياض، يعمل من شارع ابن الطفيل ويخدم مشاريع السكني والتجاري في مدينة الرياض وما حولها.</p>
-        <p>نتولى مشروعك من أول خط في المخطط إلى آخر توقيع في الرخصة: تصميم معماري يعكس احتياجك الفعلي، تصاميم إنشائية محسوبة بدقة، تصميم داخلي متكامل مع المعماري، وإشراف هندسي يضمن أن ما يُبنى هو ما رُسم.</p>
-        <p>كل تصميم يخرج من المكتب مُعد وفق <strong>كود البناء السعودي SBC</strong> واشتراطات أمانة منطقة الرياض، بحيث يمر مسار الترخيص دون مفاجآت.</p>
-        <ul class="about-points">
-          <li><span class="sq" aria-hidden="true"></span> تصميم معماري وداخلي وإنشائي تحت سقف واحد</li>
-          <li><span class="sq" aria-hidden="true"></span> متابعة إصدار رخص البناء لدى الجهات المختصة</li>
-          <li><span class="sq" aria-hidden="true"></span> إشراف هندسي دوري موثق بتقارير</li>
-        </ul>
-      </div>
-      <div class="about-draw reveal d2">
-        <span class="en">SECTION A-A / SCALE 1:100</span>
-        <svg class="draw" viewBox="0 0 520 400" aria-hidden="true">
-          <line x1="20" y1="370" x2="500" y2="370" pathLength="1"/>
-          <rect x="60" y="140" width="180" height="230" pathLength="1" class="d2"/>
-          <rect x="240" y="60" width="140" height="310" pathLength="1" class="d2"/>
-          <rect x="380" y="200" width="90" height="170" pathLength="1" class="d3"/>
-          <line x1="90" y1="180" x2="210" y2="180" pathLength="1" class="d3"/>
-          <line x1="90" y1="230" x2="210" y2="230" pathLength="1" class="d3"/>
-          <line x1="90" y1="280" x2="210" y2="280" pathLength="1" class="d3"/>
-          <line x1="90" y1="330" x2="210" y2="330" pathLength="1" class="d3"/>
-          <line x1="265" y1="100" x2="355" y2="100" pathLength="1" class="d3"/>
-          <line x1="265" y1="160" x2="355" y2="160" pathLength="1" class="d3"/>
-          <line x1="265" y1="220" x2="355" y2="220" pathLength="1" class="d3"/>
-          <line x1="265" y1="280" x2="355" y2="280" pathLength="1" class="d3"/>
-          <line x1="265" y1="330" x2="355" y2="330" pathLength="1" class="d3"/>
-          <line x1="398" y1="240" x2="452" y2="240" pathLength="1" class="d4"/>
-          <line x1="398" y1="290" x2="452" y2="290" pathLength="1" class="d4"/>
-          <line x1="398" y1="335" x2="452" y2="335" pathLength="1" class="d4"/>
-          <path class="acc d4" d="M240 60 L310 20 L380 60" pathLength="1"/>
-          <line class="acc d4" x1="20" y1="388" x2="500" y2="388" pathLength="1"/>
-        </svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">02 / SERVICES</span>
-        <h2 class="sec-title">الخدمات الهندسية</h2>
-      </div>
-      <p class="sec-note">ثماني خدمات تغطي دورة المشروع كاملة، من الدراسة الأولى إلى استلام المبنى.</p>
-    </div>
-    <div class="srv-grid">
-      <div class="srv-card reveal">
-        <span class="idx">S.01</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
-        <h3>التصميم المعماري</h3>
-        <p>مخططات معمارية كاملة للفلل والعمائر والمباني التجارية، تبدأ من دراسة الاحتياج وتنتهي بمخطط جاهز للترخيص والتنفيذ.</p>
-      </div>
-      <div class="srv-card reveal d1">
-        <span class="idx">S.02</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V4h4v16M10 20V9h4v11M16 20V13h4v7"/></svg>
-        <h3>التصاميم الإنشائية</h3>
-        <p>حسابات وتفاصيل إنشائية دقيقة للأساسات والأعمدة والأسقف، متوافقة مع كود البناء السعودي SBC.</p>
-      </div>
-      <div class="srv-card reveal d2">
-        <span class="idx">S.03</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 12h9V3M12 12v9"/></svg>
-        <h3>التصميم الداخلي</h3>
-        <p>توزيع فراغات وتشطيبات ومواد تُصمم مع المخطط المعماري لا بعده، لنتيجة متجانسة قابلة للتنفيذ.</p>
-      </div>
-      <div class="srv-card reveal">
-        <span class="idx">S.04</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/></svg>
-        <h3>الإشراف الهندسي</h3>
-        <p>زيارات إشراف دورية موثقة بتقارير، للتحقق من مطابقة التنفيذ للمخططات المعتمدة وجودة المواد.</p>
-      </div>
-      <div class="srv-card reveal d1">
-        <span class="idx">S.05</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg>
-        <h3>إصدار رخص البناء</h3>
-        <p>إعداد الملف الهندسي كاملاً وتقديمه ومتابعته لدى الأمانة والجهات المختصة حتى صدور الرخصة.</p>
-      </div>
-      <div class="srv-card reveal d2">
-        <span class="idx">S.06</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-5"/></svg>
-        <h3>تقارير السلامة الإنشائية</h3>
-        <p>فحص وتقييم فني لحالة المباني القائمة وإصدار تقارير سلامة معتمدة للجهات الرسمية.</p>
-      </div>
-      <div class="srv-card reveal">
-        <span class="idx">S.07</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
-        <h3>الرفع المساحي</h3>
-        <p>رفع مساحي دقيق للأراضي والمباني القائمة، أساس موثوق لأي تصميم أو تعديل أو ترخيص.</p>
-      </div>
-      <div class="srv-card reveal d1">
-        <span class="idx">S.08</span>
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg>
-        <h3>الاستشارات الهندسية</h3>
-        <p>رأي هندسي مستقل قبل الشراء أو التطوير أو التعديل: دراسة الموقع، الجدوى الفنية، وخيارات التنفيذ.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FIELDS / HORIZONTAL STRIP -->
-<section id="fields" class="gridbg">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">03 / FIELDS</span>
-        <h2 class="sec-title">مجالات الأعمال</h2>
-      </div>
-      <p class="sec-note">القطاعات التي نصمم لها ونشرف عليها. اسحب الشريط لاستعراضها.</p>
-    </div>
-    <div class="strip-hint reveal"><span class="arr" aria-hidden="true">←</span> اسحب للاستعراض</div>
-  </div>
-  <div class="wrap">
-    <div class="strip reveal" id="strip" tabindex="0" aria-label="معرض مجالات الأعمال">
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80&auto=format&fit=crop" alt="مبانٍ تجارية وأبراج مكتبية"></figure>
-        <div class="panel-body">
-          <span class="idx">F.01</span>
-          <h3>المباني التجارية والإدارية</h3>
-          <p>تصميم معماري وإنشائي للمعارض والمكاتب والمباني متعددة الاستخدام.</p>
-        </div>
-      </article>
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&auto=format&fit=crop" alt="فيلا سكنية حديثة"></figure>
-        <div class="panel-body">
-          <span class="idx">F.02</span>
-          <h3>الفلل السكنية</h3>
-          <p>فلل تصمم حول أسلوب حياة أصحابها، بواجهات حديثة وتوزيع داخلي عملي.</p>
-        </div>
-      </article>
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80&auto=format&fit=crop" alt="تصميم داخلي عصري"></figure>
-        <div class="panel-body">
-          <span class="idx">F.03</span>
-          <h3>التصميم الداخلي</h3>
-          <p>فراغات داخلية للسكني والتجاري تُرسم موادها وإضاءتها منذ المخطط الأول.</p>
-        </div>
-      </article>
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=900&q=80&auto=format&fit=crop" alt="موقع بناء تحت الإشراف الهندسي"></figure>
-        <div class="panel-body">
-          <span class="idx">F.04</span>
-          <h3>الإشراف على التنفيذ</h3>
-          <p>حضور هندسي ميداني في مراحل الصب والتشطيب يحمي المخطط من الاجتهادات.</p>
-        </div>
-      </article>
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80&auto=format&fit=crop" alt="مخططات هندسية وأدوات رسم"></figure>
-        <div class="panel-body">
-          <span class="idx">F.05</span>
-          <h3>المخططات والرخص</h3>
-          <p>ملفات ترخيص مكتملة الاشتراطات تقدم للأمانة والجهات المختصة دون إعادة دورات.</p>
-        </div>
-      </article>
-      <article class="panel">
-        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900&q=80&auto=format&fit=crop" alt="واجهة معمارية خرسانية"></figure>
-        <div class="panel-body">
-          <span class="idx">F.06</span>
-          <h3>الواجهات المعمارية</h3>
-          <p>تطوير وتحديث واجهات المباني القائمة بحلول مادية وإنشائية مدروسة.</p>
-        </div>
-      </article>
-    </div>
-    <p class="strip-note reveal">الصور أعلاه تعريفية بمجالات عملنا وليست مشاريع منفذة للمكتب.</p>
-  </div>
-</section>
-
-<!-- METHOD -->
-<section id="method">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">04 / METHOD</span>
-        <h2 class="sec-title">منهجية العمل</h2>
-      </div>
-      <p class="sec-note">خمس مراحل واضحة، تعرف في كل واحدة منها أين وصل مشروعك.</p>
-    </div>
-    <div class="steps reveal d1">
-      <div class="step">
-        <div class="step-no">01</div>
-        <div class="step-body">
-          <h3>جلسة التعرف</h3>
-          <p>نستمع لاحتياجك ونطلع على الأرض أو المبنى والمستندات، ثم نحدد نطاق العمل والجدول الزمني.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-no">02</div>
-        <div class="step-body">
-          <h3>الدراسة والمقترح الأولي</h3>
-          <p>نعد التصور المعماري الأولي وتوزيع الفراغات، ونراجعه معك حتى يعتمد الاتجاه العام.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-no">03</div>
-        <div class="step-body">
-          <h3>المخططات التنفيذية</h3>
-          <p>نطور المعتمد إلى مخططات معمارية وإنشائية وكهروميكانيكية كاملة وفق كود البناء السعودي SBC.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-no">04</div>
-        <div class="step-body">
-          <h3>الترخيص</h3>
-          <p>نقدم الملف الهندسي للجهات المختصة ونتابع الملاحظات حتى صدور رخصة البناء.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-no">05</div>
-        <div class="step-body">
-          <h3>الإشراف والتسليم</h3>
-          <p>نشرف على التنفيذ بزيارات موثقة، ونرافقك حتى استلام مبنى مطابق للمخططات.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">05 / FAQ</span>
-        <h2 class="sec-title">الأسئلة الشائعة</h2>
-      </div>
-    </div>
-    <div class="faq-list">
-      <details class="reveal">
-        <summary>هل يقدم المكتب خدمة إصدار رخص البناء؟</summary>
-        <p>نعم. نتولى إعداد المخططات المطلوبة وتقديمها للجهات المختصة ومتابعة الطلب حتى صدور رخصة البناء، بصفتنا مكتباً هندسياً معتمداً لدى الأمانة والجهات المختصة.</p>
-      </details>
-      <details class="reveal d1">
-        <summary>هل التصاميم متوافقة مع كود البناء السعودي SBC؟</summary>
-        <p>جميع تصاميمنا المعمارية والإنشائية تُعد وفق اشتراطات كود البناء السعودي SBC ومتطلبات أمانة منطقة الرياض.</p>
-      </details>
-      <details class="reveal d2">
-        <summary>كم يستغرق إعداد التصميم المعماري؟</summary>
-        <p>المدة تعتمد على نطاق المشروع ومساحته ومتطلباته. بعد جلسة التعرف الأولى نقدم لك جدولاً زمنياً واضحاً بمراحل التسليم قبل بدء العمل.</p>
-      </details>
-      <details class="reveal d3">
-        <summary>هل تشمل خدماتكم الإشراف على التنفيذ؟</summary>
-        <p>نعم. نقدم إشرافاً هندسياً دورياً على مراحل التنفيذ للتأكد من مطابقة البناء للمخططات المعتمدة وجودة المواد والتنفيذ.</p>
-      </details>
-      <details class="reveal d4">
-        <summary>كيف أبدأ مشروعي معكم؟</summary>
-        <p>تواصل معنا عبر واتساب على الرقم <span class="num">0503 505 612</span> أو عبر نموذج الاستشارة في الموقع، ونحدد لك موعداً لجلسة تعرف على مشروعك ومتطلباتك.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- CONSULT FORM -->
-<section id="consult">
-  <div class="wrap">
-    <div class="consult-grid">
-      <div class="consult-side reveal">
-        <span class="sec-idx">06 / CONSULT</span>
-        <h2 class="sec-title" style="margin-block-end:18px">استشارتك الأولى تبدأ برسالة</h2>
-        <p>أخبرنا باسمك ونوع الخدمة التي تحتاجها، وستصل رسالتك مباشرة إلى واتساب المكتب. نرد عليك ونحدد موعد جلسة التعرف.</p>
-        <div class="hero-rating">
-          <span class="big num">4.5</span>
-          <span>
-            <span class="stars" aria-hidden="true">★★★★½</span>
-            <small><span class="num">4.5</span> من <span class="num">11</span> تقييم على قوقل</small>
-          </span>
-        </div>
-      </div>
-      <form class="cform reveal d1" id="consultForm">
-        <label>
-          الاسم
-          <input type="text" id="fName" name="name" placeholder="اسمك الكريم" required autocomplete="name">
-        </label>
-        <label>
-          رقم الجوال
-          <input type="tel" id="fPhone" name="phone" placeholder="05XXXXXXXX" required autocomplete="tel" dir="ltr" style="text-align:start">
-        </label>
-        <label>
-          نوع الخدمة
-          <select id="fService" name="service" required>
-            <option value="" disabled selected>اختر الخدمة</option>
-            <option>تصميم معماري</option>
-            <option>تصاميم إنشائية</option>
-            <option>تصميم داخلي</option>
-            <option>إشراف هندسي</option>
-            <option>إصدار رخصة بناء</option>
-            <option>تقرير سلامة إنشائية</option>
-            <option>رفع مساحي</option>
-            <option>استشارة عامة</option>
-          </select>
-        </label>
-        <button type="submit" class="btn btn-primary">أرسل الطلب عبر واتساب</button>
-        <small>يفتح واتساب برسالة جاهزة، ولا نحتفظ ببياناتك في الموقع.</small>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <span class="sec-idx">07 / CONTACT</span>
-        <h2 class="sec-title">تواصل معنا</h2>
-      </div>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-card reveal">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-        <h3>الهاتف</h3>
-        <p><a href="tel:0503505612" class="num">0503 505 612</a></p>
-        <p>مكالمة مباشرة مع المكتب</p>
-      </div>
-      <div class="contact-card reveal d1">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .8-.1 1.4z"/></svg>
-        <h3>واتساب</h3>
-        <p><a href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener">راسلنا الآن</a></p>
-        <p>الطريقة الأسرع للرد</p>
-      </div>
-      <div class="contact-card reveal d2">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <h3>العنوان</h3>
-        <p>شارع ابن الطفيل، الرياض <span class="num">12465</span></p>
-        <p><a href="https://maps.google.com/?q=%D9%85%D9%83%D8%AA%D8%A8+%D8%A8%D8%A7%D8%AA%D9%83+%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">الموقع على قوقل ماب</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer>
-  <div class="wrap foot-grid">
-    <div>
-      <div class="foot-brand"><span class="brand-sq" aria-hidden="true"></span> باتك <span class="en" style="color:var(--mid)">BATIC ARCH + ENG</span></div>
-      <p class="foot-nap">
-        <b>مكتب باتك للاستشارات المعمارية</b><br>
-        شارع ابن الطفيل، الرياض <span class="num">12465</span> · هاتف: <span class="num">0503 505 612</span>
-      </p>
-    </div>
-    <p class="foot-credit">
-      صُمم بواسطة <a href="https://api.whatsapp.com/send?phone=966505989304" target="_blank" rel="noopener">Ali</a>
-    </p>
-  </div>
-</footer>
-
-<!-- WHATSAPP FAB -->
-<a id="fab" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .8-.1 1.4z"/></svg>
-</a>
-
-<!-- MOBILE BOTTOM BAR -->
-<div id="mbar">
-  <a class="wa" href="https://wa.me/966503505612?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-    واتساب
-  </a>
-  <a class="call" href="tel:0503505612">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-    اتصال
-  </a>
-</div>
 
 <script>
 (function(){
   'use strict';
-  var reduced = false;
-  try{ reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
 
-  /* ---- Preloader ---- */
-  function hidePreloader(){
-    try{
-      var p = document.getElementById('preloader');
-      if(!p) return;
-      p.classList.add('done');
-      setTimeout(function(){ p.style.display = 'none'; }, 550);
-    }catch(e){}
-  }
-  if(document.readyState === 'complete'){ setTimeout(hidePreloader, 300); }
-  else { window.addEventListener('load', function(){ setTimeout(hidePreloader, 300); }); }
-  setTimeout(hidePreloader, 2500); /* hard fallback */
-
-  /* ---- Progress bar ---- */
+  /* ---------- preloader ---------- */
   try{
-    var prog = document.getElementById('prog');
-    var ticking = false;
-    function updProg(){
-      ticking = false;
-      var h = document.documentElement;
-      var max = h.scrollHeight - h.clientHeight;
-      var r = max > 0 ? (h.scrollTop || document.body.scrollTop) / max : 0;
-      if(prog) prog.style.transform = 'scaleX(' + r + ')';
-      var nav = document.getElementById('nav');
-      if(nav){
-        if((h.scrollTop || 0) > 40) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-      }
-    }
-    window.addEventListener('scroll', function(){
-      if(!ticking){ ticking = true; requestAnimationFrame(updProg); }
-    }, {passive:true});
-    updProg();
+    var pre = document.getElementById('preloader');
+    var hidePre = function(){
+      if(!pre || pre.classList.contains('hide')) return;
+      pre.classList.add('hide');
+      document.body.classList.add('loaded');
+      setTimeout(function(){ pre.style.display = 'none'; }, 650);
+    };
+    window.addEventListener('load', function(){ setTimeout(hidePre, 350); });
+    setTimeout(hidePre, 2200); /* hard fallback */
   }catch(e){}
 
-  /* ---- Burger / fullscreen menu ---- */
+  /* ---------- nav scroll state + progress fallback ---------- */
+  try{
+    var nav = document.getElementById('nav');
+    var prog = document.getElementById('prog');
+    var needJsProg = !(window.CSS && CSS.supports && CSS.supports('animation-timeline: scroll()'));
+    var ticking = false;
+    var onScroll = function(){
+      if(ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY || 0;
+        if(nav) nav.classList.toggle('scrolled', y > 40);
+        if(needJsProg && prog){
+          var h = document.documentElement.scrollHeight - window.innerHeight;
+          prog.style.transform = 'scaleX(' + (h > 0 ? Math.min(y / h, 1) : 0) + ')';
+        }
+        /* near bottom: make sure nothing stays hidden */
+        if(y + window.innerHeight >= document.documentElement.scrollHeight - 60){
+          document.querySelectorAll('.reveal:not(.visible)').forEach(function(el){ el.classList.add('visible'); });
+        }
+        ticking = false;
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive:true });
+    onScroll();
+  }catch(e){}
+
+  /* ---------- burger / menu ---------- */
   try{
     var burger = document.getElementById('burger');
     var menu = document.getElementById('menu');
     if(burger && menu){
-      burger.addEventListener('click', function(){
-        var open = menu.classList.toggle('open');
+      var setMenu = function(open){
         burger.classList.toggle('open', open);
+        menu.classList.toggle('open', open);
         burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-        burger.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+        menu.setAttribute('aria-hidden', open ? 'false' : 'true');
         document.body.style.overflow = open ? 'hidden' : '';
-      });
-      menu.querySelectorAll('a').forEach(function(a){
-        a.addEventListener('click', function(){
-          menu.classList.remove('open');
-          burger.classList.remove('open');
-          burger.setAttribute('aria-expanded','false');
-          document.body.style.overflow = '';
-        });
-      });
+      };
+      burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+      menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
     }
   }catch(e){}
 
-  /* ---- Scroll reveal (IO + safety) ---- */
+  /* ---------- scroll reveal ---------- */
   try{
-    var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-    function showAll(){ reveals.forEach(function(el){ el.classList.add('visible'); }); }
-    if(reduced || !('IntersectionObserver' in window)){
-      showAll();
-    } else {
+    var reveals = document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
       var io = new IntersectionObserver(function(entries){
         entries.forEach(function(en){
-          if(en.isIntersecting){
-            en.target.classList.add('visible');
-            io.unobserve(en.target);
-          }
+          if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); }
         });
-      }, {threshold: .12, rootMargin: '0px 0px -7% 0px'});
+      }, { threshold: .1, rootMargin: '0px 0px -6% 0px' });
       reveals.forEach(function(el){ io.observe(el); });
-      setTimeout(showAll, 2600); /* safety: nothing stays hidden */
+      /* safety: anything already in view but missed */
+      setTimeout(function(){
+        reveals.forEach(function(el){
+          var r = el.getBoundingClientRect();
+          if(r.top < window.innerHeight && r.bottom > 0) el.classList.add('visible');
+        });
+      }, 2600);
+    }else{
+      reveals.forEach(function(el){ el.classList.add('visible'); });
     }
-  }catch(e){
-    try{ document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); }); }catch(e2){}
-  }
+  }catch(e){ document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); }); }
 
-  /* ---- Rating count-up ---- */
+  /* ---------- wireframe building fill fallback ---------- */
   try{
-    var rateEl = document.getElementById('rateNum');
-    if(rateEl){
-      var target = parseFloat(rateEl.getAttribute('data-target')) || 4.5;
-      var done = false;
-      function runCount(){
-        if(done) return; done = true;
-        if(reduced){ rateEl.textContent = target.toFixed(1); return; }
-        var t0 = null, dur = 1400;
-        function frame(ts){
-          if(!t0) t0 = ts;
-          var p = Math.min((ts - t0) / dur, 1);
-          var eased = 1 - Math.pow(1 - p, 3);
-          rateEl.textContent = (target * eased).toFixed(1);
-          if(p < 1) requestAnimationFrame(frame);
-        }
-        requestAnimationFrame(frame);
-        setTimeout(function(){ rateEl.textContent = target.toFixed(1); }, dur + 400); /* snap fallback */
-      }
-      var rio = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){ if(en.isIntersecting){ runCount(); rio.disconnect(); } });
-      }, {threshold: .4});
-      rio.observe(rateEl);
-      setTimeout(runCount, 3000); /* hidden-tab fallback */
+    var bwrap = document.querySelector('.bwrap');
+    if(bwrap && 'IntersectionObserver' in window){
+      var bio = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){ bwrap.classList.add('visible'); bio.disconnect(); }
+        });
+      }, { threshold: .25 });
+      bio.observe(bwrap);
+    }else if(bwrap){ bwrap.classList.add('visible'); }
+  }catch(e){}
+
+  /* ---------- count-up ---------- */
+  try{
+    var counters = document.querySelectorAll('[data-count]');
+    var runCount = function(el){
+      if(el.dataset.done) return;
+      el.dataset.done = '1';
+      var target = parseFloat(el.dataset.count);
+      var dec = parseInt(el.dataset.dec || '0', 10);
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(reduce){ el.textContent = target.toFixed(dec); return; }
+      var t0 = null, dur = 1500;
+      var step = function(ts){
+        if(!t0) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * eased).toFixed(dec);
+        if(p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+      setTimeout(function(){ el.textContent = target.toFixed(dec); }, 1800); /* snap fallback */
+    };
+    if('IntersectionObserver' in window){
+      var cio = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){ if(en.isIntersecting){ runCount(en.target); cio.unobserve(en.target); } });
+      }, { threshold: .4 });
+      counters.forEach(function(el){ cio.observe(el); });
+      setTimeout(function(){ counters.forEach(runCount); }, 3500);
+    }else{
+      counters.forEach(runCount);
     }
   }catch(e){}
 
-  /* ---- Consultation form -> WhatsApp ---- */
+  /* ---------- consultation form -> WhatsApp ---------- */
   try{
-    var form = document.getElementById('consultForm');
+    var form = document.getElementById('waForm');
     if(form){
       form.addEventListener('submit', function(ev){
         ev.preventDefault();
-        var name = (document.getElementById('fName').value || '').trim();
-        var phone = (document.getElementById('fPhone').value || '').trim();
-        var srv = document.getElementById('fService').value || '';
-        var msg = 'مرحباً، معكم ' + name + '\nرقم الجوال: ' + phone + '\nأرغب بخدمة: ' + srv + '\nأرجو تحديد موعد استشارة.';
-        var url = 'https://wa.me/966503505612?text=' + encodeURIComponent(msg);
-        window.open(url, '_blank', 'noopener');
+        var name = (document.getElementById('fname').value || '').trim();
+        var phone = (document.getElementById('fphone').value || '').trim();
+        var type = document.getElementById('ftype').value;
+        if(!name || !phone){
+          [document.getElementById('fname'), document.getElementById('fphone')].forEach(function(inp){
+            if(inp && !inp.value.trim()){ inp.style.borderColor = '#f25a05'; }
+          });
+          return;
+        }
+        var msg = 'مرحبًا مكتب باتك، أنا ' + name + '، أرغب باستشارة معمارية بخصوص: ' + type + '. رقمي: ' + phone;
+        window.open('https://wa.me/966503505612?text=' + encodeURIComponent(msg), '_blank', 'noopener');
       });
     }
   }catch(e){}
+
 })();
 </script>
 </body>
